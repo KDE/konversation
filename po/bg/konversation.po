@@ -3,20 +3,20 @@
 #
 # Zlatko Popov <zlatkopopov@fsa-bg.org>, 2006, 2007.
 # Yasen Pramatarov <yasen@lindeas.com>, 2009, 2011.
-# SPDX-FileCopyrightText: 2024, 2025 Mincho Kondarev <mkondarev@yahoo.de>
+# SPDX-FileCopyrightText: 2024-2026 Mincho Kondarev <mkondarev@yahoo.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: konversation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 00:13+0000\n"
-"PO-Revision-Date: 2025-11-28 19:43+0100\n"
+"PO-Revision-Date: 2026-11-29 12:17+0100\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
 "Language: bg\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.07.70\n"
+"X-Generator: Lokalize 26.08.3\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -3786,7 +3786,7 @@ msgstr "Изчистване на изображението"
 #: src/dcc/whiteboardtoolbar.cpp:35 src/viewer/logfilereader.cpp:38
 #, kde-format
 msgid "Save As..."
-msgstr "Запис като..."
+msgstr "Запазване като..."
 
 #: src/dcc/whiteboardtoolbar.cpp:38
 #, kde-format
@@ -3842,7 +3842,7 @@ msgstr "Изберете цвят от изображението"
 #: src/dcc/whiteboardtoolbar.cpp:228
 #, kde-format
 msgid "Save Image"
-msgstr "Запис на изображението"
+msgstr "Запазване на изображението"
 
 #: src/dcc/whiteboardtoolbar.cpp:228
 #, kde-format
@@ -5317,7 +5317,7 @@ msgstr "Неуникални потребители: %1 (%2 показан)"
 #: src/irc/channellistpanel.cpp:354
 #, kde-format
 msgid "Save Channel List"
-msgstr "Записване на списъка с канали"
+msgstr "Запазване на списъка с канали"
 
 #: src/irc/channellistpanel.cpp:386
 #, kde-format
@@ -9043,7 +9043,7 @@ msgstr ""
 #: src/urlcatcher.cpp:97
 #, kde-format
 msgid "&Save..."
-msgstr "&Запис..."
+msgstr "&Запазване..."
 
 #: src/urlcatcher.cpp:100
 #, kde-format
@@ -9173,12 +9173,12 @@ msgstr ""
 #: src/urlcatcher.cpp:266 src/viewer/irccontextmenus.cpp:761
 #, kde-format
 msgid "Save link as"
-msgstr "Запис на връзката като"
+msgstr "Запазване на връзката като"
 
 #: src/urlcatcher.cpp:333
 #, kde-format
 msgid "Save URL List"
-msgstr "Записване на списъка с URL адреси"
+msgstr "Запазване на списъка с URL адреси"
 
 #: src/urlcatcher.cpp:360
 #, kde-format
@@ -9650,7 +9650,7 @@ msgstr "Отваряне с..."
 #: src/viewer/irccontextmenus.cpp:142
 #, kde-format
 msgid "Save Link As..."
-msgstr "Запис на връзката като..."
+msgstr "Запазване на връзката като..."
 
 #: src/viewer/irccontextmenus.cpp:282
 #, kde-format
@@ -9975,7 +9975,7 @@ msgstr ""
 #: src/viewer/logfilereader.cpp:150
 #, kde-format
 msgid "Save Logfile"
-msgstr "Записване на файл-регистъра"
+msgstr "Запазване на файл-регистъра"
 
 #: src/viewer/logfilereader.cpp:154
 #, kde-format
