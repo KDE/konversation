@@ -1231,7 +1231,7 @@ here, all the <guilabel
 
 <callout arearefs="pt-channellist-1"
 ><para
->Buraya bir süzgeç dizisi girin.</para
+>Buraya bir süzgeç dizgesi girin.</para
 ></callout>
 
 <callout arearefs="pt-channellist-2"
@@ -1248,7 +1248,7 @@ here, all the <guilabel
 
 <callout arearefs="pt-channellist-4"
 ><para
->Süzülmüş kanal listesi burada görüntülenir. Düzenli ifadeler kullanmazsanız &konversation;’un adını girdiğiniz süzgeç dizisini içeren tüm kanalları listelediğine dikkat edin. Kanal adının girdiğiniz diziyle başlaması gerekmez.</para
+>Süzülmüş kanal listesi burada görüntülenir. Düzenli ifadeler kullanmazsanız &konversation;’un adını girdiğiniz süzgeç dizgesini içeren tüm kanalları listelediğine dikkat edin. Kanal adının girdiğiniz dizgeyle başlaması gerekmez.</para
 ></callout>
 
 <callout arearefs="pt-channellist-5"
@@ -1660,7 +1660,7 @@ Settings->Configure Konversation->Notifications->Tabs->Use colored LEDs needs to
 
 <note>
 <para
->Kanal ve sorgu sekmelerinin geçmişinde iletilerin nasıl görüntüleneceğini denetleyebilirsiniz. Örneğin, iletilerin rengini değiştirebilir, bir diziyi içeren bir ileti alındığında bir ses çalabilir veya iletileri kendiliğinden yanıtlayabilirsiniz. Daha fazla bilgi için <link linkend="highlighting"
+>Kanal ve sorgu sekmelerinin geçmişinde iletilerin nasıl görüntüleneceğini denetleyebilirsiniz. Örneğin, iletilerin rengini değiştirebilir, bir dizgeyi içeren bir ileti alındığında bir ses çalabilir veya iletileri kendiliğinden yanıtlayabilirsiniz. Daha fazla bilgi için <link linkend="highlighting"
 >İletileri vurgulamak</link
 > bölümüne bakın. </para>
 </note>
@@ -2422,7 +2422,7 @@ part of the listing.
 ></callout>
 <callout arearefs="pt-highlight-3"
 ><para
->Buraya bir dizi dizgisi girin. İletinin herhangi bir yerinde bu kalıpla eşleşen herhangi bir ileti alındığında, iletiyi vurgulama etkinleştirilecektir. </para
+>Buraya bir dizge dizgisi girin. İletinin herhangi bir yerinde bu kalıpla eşleşen herhangi bir ileti alındığında, iletiyi vurgulama etkinleştirilecektir. </para
 ></callout>
 <callout arearefs="pt-highlight-4"
 ><para
@@ -4051,7 +4051,7 @@ part of the listing.
 ></para>
 
 <para
->&Linux; sürümünüzün dizisini (<quote
+>&Linux; sürümünüzün dizgesini (<quote
 >uname -a</quote
 > çıktısı) kanala gönderir.</para>
 
@@ -4511,7 +4511,7 @@ part of the listing.
 ><replaceable
 >uname -a</replaceable
 ></userinput
-> geçirir. Bu komut ile, &Linux; sürümünüz kanala yazdırılır.</para>
+> komutunu geçirir. Bu komut ile, &Linux; sürümünüzü gösteren dizge kanala yazdırılır.</para>
 
 <para
 >&konversation; ile kurulu gelen betikler hakkkında daha fazla öğrenmek için lütfen <link linkend="scripts_ref"
@@ -4597,12 +4597,12 @@ $@ | while read line; do qdbus org.kde.konversation /irc say $SERVER "$TARGET" "
 > <replaceable
 >bug</replaceable
 > [<replaceable
->hata numarası|arama dizisi</replaceable
+>hata numarası|arama dizgesi</replaceable
 >]</userinput
 ></term>
 <listitem>
   <para
->Bu betik ile, verilen diziyi veya hata numarasını <ulink url="https://bugs.kde.org/"
+>Bu betik ile, verilen dizgeyi veya hata numarasını <ulink url="https://bugs.kde.org/"
 >&kde;’nin Bugzilla’sında</ulink
 > arayabilirsiniz.</para>
 <para
@@ -5087,7 +5087,7 @@ or menu bars. -->
 		<listitem
 ><para>
 				<action
->Geçerli ekranda metin dizileri arar.</action>
+>Geçerli ekranda metin dizgeleri arar.</action>
 			</para
 ></listitem>
 	</varlistentry>
@@ -5107,7 +5107,7 @@ or menu bars. -->
 		<listitem
 ><para>
 				<action
->Önceki arama dizisini kullanarak geçerli ekranda yeniden metin dizileri arar.</action>
+>Önceki arama dizgesini kullanarak geçerli ekranda, metin dizgelerini yeniden arar.</action>
 			</para
 ></listitem>
 	</varlistentry>
