@@ -1343,7 +1343,7 @@ depending upon your network bandwidth.  If your client is too slow, the server m
 > denir. Yalnızca geçerli sekme bir kanal ise görünür. Kanaldaki herkese bir ileti göndermek için iletiyi buraya yazın ve &Enter; düğmesine basın. İletiniz ve diğer herkesin iletileri yukarıdaki kanal geçmişinde görünür. Her iletinin önünde saat ve kullanıcının takma adı yer alır.</para>
 
  <para
->Panodan da metin yapıştırabilirsiniz. Yapıştırılan metinde birden fazla satır (yenisatır) varsa bir iletişim kutusu görüntülenir. Metni istediğiniz gibi düzenleyin ve <guibutton
+>Panodan da metin yapıştırabilirsiniz. Yapıştırılan metinde birden fazla satır (yeni satır) varsa bir iletişim kutusu görüntülenir. Metni istediğiniz gibi düzenleyin ve <guibutton
 >Tamam</guibutton
 >’a tıklayın. </para>
 
