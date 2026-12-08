@@ -20,7 +20,7 @@ msgstr ""
 "Project-Id-Version: extragear-network-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-12-05 21:40+0300\n"
+"PO-Revision-Date: 2026-12-07 17:46+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -9978,7 +9978,7 @@ msgstr "&Alıntı Belirteçleri Ekle"
 #: src/viewer/pasteeditor.ui:43
 #, kde-format
 msgid "&Remove Newlines"
-msgstr "&Yenisatırları Kaldır"
+msgstr "&Yeni Satırları Kaldır"
 
 #: src/viewer/rawlog.cpp:17 src/viewer/viewcontainer.cpp:2737
 #, kde-format
