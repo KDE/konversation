@@ -642,7 +642,7 @@
       <li xml:lang="it">Supporto di codifiche per canale</li>
       <li xml:lang="ka">თითოეული არხისთვის განსხვავებული კოდირების მხარდაჭერა</li>
       <li xml:lang="ko">채널별 인코딩 지원</li>
-      <li xml:lang="lv">Kanālu kodēšanas atbalsts</li>
+      <li xml:lang="lv">Kodējuma atbalsts katram kanālam atsevišķi</li>
       <li xml:lang="nl">Ondersteuning voor codering per kanaal</li>
       <li xml:lang="nn">Støtte for ulike teiknkodingar for ulike kanalar</li>
       <li xml:lang="pl">Kodowanie zależne od kanału</li>
@@ -684,7 +684,7 @@
       <li xml:lang="it">Supporto di temi per le icone dei nick</li>
       <li xml:lang="ka">თემების მხარდაჭერა ფსევდონიმის ხატულებისთვის</li>
       <li xml:lang="ko">별명 아이콘 테마 지원</li>
-      <li xml:lang="lv">Motīvu atbalsts niku ikonām</li>
+      <li xml:lang="lv">Motīvu atbalsts segvārdu ikonām</li>
       <li xml:lang="nl">Ondersteuning van thema voor pictogrammen bij schermnamen.</li>
       <li xml:lang="nn">Temastøtte for deltakarikon</li>
       <li xml:lang="pl">Obsługa wystrojów dla ikon pseudonimów</li>
@@ -727,7 +727,7 @@
       <li xml:lang="it">Altamente configurabile</li>
       <li xml:lang="ka">ბევრი პარამეტრის მქონე</li>
       <li xml:lang="ko">다양하게 설정 가능</li>
-      <li xml:lang="lv">Konfigurējams</li>
+      <li xml:lang="lv">Plaši konfigurējams</li>
       <li xml:lang="nl">Hoog instelbaar</li>
       <li xml:lang="nn">Kan tilpassast på mange måtar</li>
       <li xml:lang="pl">Wysoce ustawialny</li>
