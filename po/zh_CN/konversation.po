@@ -709,7 +709,7 @@ msgstr "命令消息(&D)："
 #: src/config/colorsappearance_config.ui:364
 #, kde-format
 msgid "&Query message:"
-msgstr "对话消息(&Q)："
+msgstr "私聊消息(&Q)："
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_9)
 #: src/config/colorsappearance_config.ui:377
@@ -1501,7 +1501,7 @@ msgstr "通知"
 #: src/config/ignore_configui.ui:111 src/viewer/ignorelistviewitem.cpp:36
 #, kde-format
 msgid "Query"
-msgstr "对话"
+msgstr "私聊"
 
 #. i18n: ectx: property (text), widget (QCheckBox, chkInvite)
 #: src/config/ignore_configui.ui:118 src/irc/inputfilter.cpp:680
@@ -1553,14 +1553,14 @@ msgstr "在昵称旁显示真实姓名(&S)"
 #: src/config/konversation.kcfg:443 src/config/launcherentry_config.ui:56
 #, kde-format
 msgid "All events"
-msgstr ""
+msgstr "所有事件"
 
 #. i18n: ectx: label, entry (LauncherEntryCountMode), group (LauncherEntry)
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_LauncherEntryCountMode)
 #: src/config/konversation.kcfg:446 src/config/launcherentry_config.ui:61
 #, kde-format
 msgid "Channels and queries with events"
-msgstr ""
+msgstr "包含事件的频道和私聊"
 
 #. i18n: ectx: label, entry (OpenWatchedNicksAtStartup), group (Notify List)
 #: src/config/konversation.kcfg:577
@@ -1572,19 +1572,19 @@ msgstr "在程序启动时自动打开昵称监视列表"
 #: src/config/launcherentry_config.ui:29
 #, kde-format
 msgid "&Enable Display of Unseen Events Count On Launcher Entry"
-msgstr ""
+msgstr "在启动器入口上显示未查看事件数"
 
 #. i18n: ectx: property (text), widget (QLabel, modeLbl)
 #: src/config/launcherentry_config.ui:45
 #, kde-format
 msgid "Count &mode:"
-msgstr ""
+msgstr "计数模式："
 
 #. i18n: ectx: property (title), widget (QGroupBox, countedEventsGroupBox)
 #: src/config/launcherentry_config.ui:72
 #, kde-format
 msgid "Counted Events"
-msgstr ""
+msgstr "计入的事件"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LauncherEntryCountUseMsgs)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabNotificationsMsgs)
@@ -1664,7 +1664,7 @@ msgstr "启用日志(&E)"
 #: src/config/log_config.ui:33
 #, kde-format
 msgid "Only log private conversations (queries, DCC chats)"
-msgstr "仅日志记录私密对话 (查询，DCC 聊天)"
+msgstr "仅将私密对话输出到日志 (私聊，DCC 聊天)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LowerLog)
 #: src/config/log_config.ui:40
@@ -2047,7 +2047,7 @@ msgstr "屏幕显示"
 #: src/config/settingsdialog.cpp:180
 #, kde-format
 msgid "Launcher Entry"
-msgstr ""
+msgstr "启动器入口"
 
 #: src/config/settingsdialog.cpp:186
 #, kde-format
@@ -2153,7 +2153,7 @@ msgstr "焦点转移至新标签页(&F)"
 #: src/config/tabs_configui.ui:111
 #, kde-format
 msgid "Focus new &queries"
-msgstr "强制使用新的查询(&Q)"
+msgstr "聚焦到新的私聊 (&Q)"
 
 #. i18n: ectx: property (title), widget (QGroupBox, mouseGBox)
 #: src/config/tabs_configui.ui:121
@@ -2310,7 +2310,7 @@ msgctxt ""
 "concludes sentence \"Show a warning dialog when...\""
 msgid ""
 "... an open query exists for a nickname that has just been marked as ignored"
-msgstr ""
+msgstr "... 存在开放的私聊，但对应昵称刚被标记为忽略"
 
 #: src/config/warnings_config.cpp:154
 #, kde-format
@@ -2318,7 +2318,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... switching a connection to a different server in the same network"
-msgstr ""
+msgstr "... 在同一网络中切换连接到不同的服务器"
 
 #: src/config/warnings_config.cpp:157
 #, kde-format
@@ -2350,7 +2350,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing a query tab"
-msgstr "... 关闭查询标签页"
+msgstr "... 关闭私聊标签页"
 
 #: src/config/warnings_config.cpp:169
 #, kde-format
@@ -2399,7 +2399,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... quitting Konversation via the tray icon"
-msgstr ""
+msgstr "... 通过托盘图标退出 Konversation"
 
 #: src/config/warnings_config.cpp:187
 #, kde-format
@@ -2407,7 +2407,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... you have chosen to ignore a nickname"
-msgstr ""
+msgstr "... 您选择忽略一个昵称时"
 
 #: src/config/warnings_config.cpp:190
 #, kde-format
@@ -2415,7 +2415,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... you have chosen to stop ignoring a nickname"
-msgstr ""
+msgstr "... 你选择停止忽略一个昵称时"
 
 #: src/config/warnings_config.cpp:193
 #, kde-format
@@ -2423,7 +2423,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... quitting Konversation while DCC file transfers are active"
-msgstr ""
+msgstr "... 当 DCC 传输处于活跃状态时退出 Konversation"
 
 #: src/config/warnings_config.cpp:196
 #, kde-format
@@ -2432,7 +2432,7 @@ msgctxt ""
 "concludes sentence \"Show a warning dialog when...\""
 msgid ""
 "... some characters in a message are incompatible with the active encoding"
-msgstr ""
+msgstr "... 消息中存在与当前编码不兼容的字符时"
 
 #: src/config/warnings_config.cpp:199
 #, kde-format
@@ -2440,7 +2440,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing the window will minimize to the system tray"
-msgstr ""
+msgstr "... 关闭窗口将最小化到系统托盘时"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, dialogListView)
 #: src/config/warnings_configui.ui:29
@@ -3362,7 +3362,7 @@ msgstr[0] "您要执行已选的 %1 文件，确认继续吗？"
 msgctxt "@action:button"
 msgid "Execute %1 File"
 msgid_plural "Execute %1 Files"
-msgstr[0] ""
+msgstr[0] "执行 %1 个文件"
 
 #: src/dcc/transferrecv.cpp:197
 #, kde-format
@@ -3377,7 +3377,7 @@ msgstr "无效的发送者地址(%1)"
 #: src/dcc/transferrecv.cpp:211
 #, kde-format
 msgid "Unsupported negotiation (filesize=0)"
-msgstr "不支持的对话(文件大小=0)"
+msgstr "不支持的协商（空文件）"
 
 #: src/dcc/transferrecv.cpp:316
 #, kde-format
@@ -3785,28 +3785,28 @@ msgstr ""
 #: src/identitydialog.cpp:86
 #, kde-format
 msgid "SASL PLAIN"
-msgstr ""
+msgstr "SASL PLAIN"
 
 #: src/identitydialog.cpp:87
 #, kde-format
 msgctxt "Cert = Certificate"
 msgid "SASL EXTERNAL (Cert)"
-msgstr ""
+msgstr "SASL EXTERNAL (证书)"
 
 #: src/identitydialog.cpp:88
 #, kde-format
 msgid "Standard NickServ"
-msgstr ""
+msgstr "标准 NickServ"
 
 #: src/identitydialog.cpp:89
 #, kde-format
 msgid "Server Password"
-msgstr ""
+msgstr "服务器密码"
 
 #: src/identitydialog.cpp:90
 #, kde-format
 msgid "SSL Client Certificate"
-msgstr ""
+msgstr "SSL 客户端证书"
 
 #: src/identitydialog.cpp:96
 #, kde-format
@@ -3879,7 +3879,7 @@ msgstr "您必须在身份信息内添加至少一个昵称。"
 #: src/identitydialog.cpp:392
 #, kde-format
 msgid "Nicks must not contain spaces."
-msgstr ""
+msgstr "昵称不能包含空格。"
 
 #: src/identitydialog.cpp:405
 #, kde-format
@@ -3889,7 +3889,7 @@ msgstr "请输入真实姓名。"
 #: src/identitydialog.cpp:416
 #, kde-format
 msgid "Ident must not contain spaces."
-msgstr ""
+msgstr "身份不能包含空格。"
 
 #: src/identitydialog.cpp:463
 #, kde-format
@@ -3901,7 +3901,7 @@ msgstr "NickServ 可能无法与自动加入功能正常使用，推荐您使用
 msgid ""
 "The password entered here will override the one set in the server settings, "
 "if any."
-msgstr ""
+msgstr "此处输入的密码将覆盖服务器设置中的（如果有的话）。"
 
 #: src/identitydialog.cpp:481
 #, kde-format
@@ -3914,7 +3914,7 @@ msgstr "(可选)"
 msgid ""
 "Certificate-based authentication forces SSL to be enabled for a connection, "
 "overriding any server settings."
-msgstr ""
+msgstr "基于证书的身份验证强制启用 SSL 连接，覆盖任何服务器设置。"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/identitydialog.ui:37
@@ -4011,7 +4011,7 @@ msgstr "密码(&S)："
 #: src/identitydialog.ui:313
 #, kde-format
 msgid "PEM file:"
-msgstr ""
+msgstr "PEM 文件："
 
 #. i18n: ectx: attribute (title), widget (QWidget, awayWidget)
 #: src/identitydialog.ui:327
@@ -4051,6 +4051,8 @@ msgid ""
 "entered as an argument to the <b>/away</b> or <b>/aaway</b> commands, and "
 "also when Global Away is toggled from the menu or via the keyboard shortcut."
 msgstr ""
+"您在此输入的文本作为离开消息，当没有传入消息参数到 <b>/away</b> 或 <b>/"
+"aaway</b> 命令时，也当全局离开开关从菜单或键盘快捷键切换时。"
 
 #. i18n: ectx: property (text), widget (QLabel, awayNicknameLabel)
 #: src/identitydialog.ui:360
@@ -4084,6 +4086,8 @@ msgid ""
 "using this Identity away when the screensaver starts or after a period of "
 "user inactivity configured below."
 msgstr ""
+"若勾选此框， Konversation 将在屏幕保护程序启动时或在以下配置的一段时间内不活"
+"跃后，自动将此身份的所有连接设为离开。"
 
 #. i18n: ectx: property (title), widget (QGroupBox, automaticAwayGroup)
 #: src/identitydialog.ui:386
@@ -4111,6 +4115,8 @@ msgid ""
 "connections using this Identity when the screensaver stops or new user "
 "activity is detected."
 msgstr ""
+"若勾选此框， Konversation 将在屏幕保护程序停止时或在用户活动后，自动取消此身"
+"份的所有连接的离开状态。"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_automaticUnawayChBox)
 #: src/identitydialog.ui:440
@@ -4128,6 +4134,9 @@ msgid ""
 "command. <b>%t</b> in the return command is replaced with the length of time "
 "you were away."
 msgstr ""
+"若勾选此框，Konversation 将自动在此身份的所有频道中运行离开命令，其中 <b>%s</"
+"b> 会被替换成离开消息。当您返回时，会运行返回命令，其中 <b>%t</b> 会被替换成"
+"您已离开的时长。"
 
 #. i18n: ectx: property (title), widget (QGroupBox, awayCommandsGroup)
 #: src/identitydialog.ui:459
@@ -4363,7 +4372,7 @@ msgstr "加入"
 #, kde-format
 msgctxt "%1 = our hostmask, %2 = channel"
 msgid "You (%1) have joined the channel %2."
-msgstr ""
+msgstr "您 (%1) 已加入频道 %2 。"
 
 #: src/irc/channel.cpp:1112
 #, kde-format
@@ -4382,13 +4391,13 @@ msgstr "退出"
 #: src/irc/channel.cpp:1138
 #, kde-format
 msgid "You (%1) have left this server."
-msgstr ""
+msgstr "您 (%1) 已离开此服务器。"
 
 #: src/irc/channel.cpp:1140
 #, kde-format
 msgctxt "%1 = our hostmask, %2 = reason"
 msgid "You (%1) have left this server (%2)."
-msgstr ""
+msgstr "您 (%1) 已离开此服务器 (%2)。"
 
 #: src/irc/channel.cpp:1146 src/irc/channel.cpp:1148 src/irc/channel.cpp:1171
 #: src/irc/channel.cpp:1174 src/viewer/ircview.cpp:841
@@ -4406,29 +4415,29 @@ msgstr "您已经离开了频道 %1。"
 #, kde-format
 msgctxt "%1 = our hostmask, %2 = channel, %3 = reason"
 msgid "You (%1) have left channel %2 (%3)."
-msgstr ""
+msgstr "您 (%1) 已离开频道 %2 (%3)。"
 
 #: src/irc/channel.cpp:1162
 #, kde-format
 msgid "%1 (%2) has left this server."
-msgstr ""
+msgstr "%1 (%2) 已离开此服务器。"
 
 #: src/irc/channel.cpp:1166
 #, kde-format
 msgctxt "%1 = nick, %2 = hostname, %3 = reason"
 msgid "%1 (%2) has left this server (%3)."
-msgstr ""
+msgstr "%1 (%2) 已离开此服务器 (%3)。"
 
 #: src/irc/channel.cpp:1171
 #, kde-format
 msgid "%1 (%2) has left this channel."
-msgstr ""
+msgstr "%1 (%2) 已离开此频道。"
 
 #: src/irc/channel.cpp:1175
 #, kde-format
 msgctxt "%1 = nick, %2 = hostmask, %3 = reason"
 msgid "%1 (%2) has left this channel (%3)."
-msgstr ""
+msgstr "%1 (%2) 已离开此频道 (%3)。"
 
 #: src/irc/channel.cpp:1223 src/irc/channel.cpp:1225 src/irc/channel.cpp:1232
 #: src/irc/channel.cpp:1237 src/irc/channel.cpp:1258 src/irc/channel.cpp:1260
@@ -5568,7 +5577,7 @@ msgstr "昵称已经在使用，尝试另一个。"
 msgid ""
 "The nickname %1 was already in use, but the connection failed before you "
 "responded."
-msgstr ""
+msgstr "昵称 %1 已被使用，但在您回复之前连接失败。"
 
 #: src/irc/inputfilter.cpp:1586
 #, kde-format
@@ -5578,7 +5587,7 @@ msgstr "昵称已经在使用，尝试 %1。"
 #: src/irc/inputfilter.cpp:1615
 #, kde-format
 msgid "Erroneous nickname. Changing nick to %1."
-msgstr ""
+msgstr "有错误的昵称，改名为 %1。"
 
 #: src/irc/inputfilter.cpp:1626
 #, kde-format
@@ -5911,27 +5920,27 @@ msgstr "%1：此命令要求更多参数。"
 msgid ""
 "Cannot join %1: The channel is password-protected and either a wrong or no "
 "password was given."
-msgstr ""
+msgstr "无法加入 %1：频道受密码保护，可能密码错误或未提供密码。"
 
 #: src/irc/inputfilter.cpp:2491
 #, kde-format
 msgid "You are now logged in as %1."
-msgstr ""
+msgstr "您已登录为 %1。"
 
 #: src/irc/inputfilter.cpp:2499
 #, kde-format
 msgid "SASL authentication successful."
-msgstr ""
+msgstr "SASL 认证成功。"
 
 #: src/irc/inputfilter.cpp:2512
 #, kde-format
 msgid "SASL authentication attempt failed."
-msgstr ""
+msgstr "SASL 认证尝试失败。"
 
 #: src/irc/inputfilter.cpp:2521
 #, kde-format
 msgid "SASL authentication aborted."
-msgstr ""
+msgstr "SASL 认证已中止。"
 
 #: src/irc/invitedialog.cpp:22
 #, kde-format
@@ -5955,7 +5964,7 @@ msgstr "..."
 msgid ""
 "You have received invites for the following channels. Select the channels "
 "you want to join:"
-msgstr ""
+msgstr "您已收到以下频道的邀请，请选择您想要加入的频道："
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_joinPreferences)
 #: src/irc/invitedialog.ui:44
@@ -6019,7 +6028,7 @@ msgstr "主机掩码："
 #: src/irc/nickinfo.cpp:224
 #, kde-format
 msgid "Away&nbsp;Message:"
-msgstr ""
+msgstr "离开消息："
 
 #: src/irc/nickinfo.cpp:228
 #, kde-format
@@ -6048,6 +6057,16 @@ msgid ""
 "their current status. See the Konversation Handbook for more information.</"
 "p></qt>"
 msgstr ""
+"<qt><p>这里显示了当前频道里的所有人员，每个人的昵称都会被列出，辅以表示他们各"
+"自状态的图标。<br /></p><table><tr><th>%1</th><td>表示此人拥有管理员权限。</"
+"td></tr><tr><th>%2</th><td>表示此人是频道的所有者。</td></tr><tr><th>%3</"
+"th><td>表示此人是频道的操作员。</td></tr><tr><th>%4</th><td>表示此人是频道的"
+"操作助理。</td></tr><tr><th>%5</th><td>表示此人拥有发言权限，可以在相应的频道"
+"里发言。</td></tr><tr><th>%6</th><td>表示此人没有任何特别权限。</td></"
+"tr><tr><th>%7</th><td>这意味着此人当前处于离开状态。</td></tr></table><p>管理"
+"员、频道所有者、助理在不同 IRC 服务器上的含义可能会各不一样。</p><p>将鼠标悬"
+"停在昵称上将会显示相应人员的当前状态以及任何关联到地址簿里的信息，查看 "
+"Konversation 手册可以获得更多相关说明。</p></qt>"
 
 #: src/irc/nicksonline.cpp:29
 #, kde-format
@@ -6063,7 +6082,7 @@ msgstr "添加昵称(&A)..."
 #, kde-format
 msgid ""
 "Click to add a new nick to the list of nicknames that appear on this screen."
-msgstr ""
+msgstr "点击添加新的昵称到此屏幕上的昵称列表。"
 
 #: src/irc/nicksonline.cpp:36
 #, kde-format
@@ -6074,7 +6093,7 @@ msgstr "删除昵称(&R)"
 #, kde-format
 msgid ""
 "Click to remove a nick from the list of nicknames that appear on this screen."
-msgstr ""
+msgstr "点击从此屏幕上的昵称列表移除昵称。"
 
 #: src/irc/nicksonline.cpp:39 src/viewer/irccontextmenus.cpp:430
 #, kde-format
@@ -6084,7 +6103,7 @@ msgstr "Whois(&W)"
 #: src/irc/nicksonline.cpp:40
 #, kde-format
 msgid "Open &Query"
-msgstr "打开对话(&Q)"
+msgstr "打开私聊 (&Q)"
 
 #: src/irc/nicksonline.cpp:42
 #, kde-format
@@ -6160,6 +6179,8 @@ msgid ""
 "current encoding. If you choose to continue anyway those characters will be "
 "replaced by a '?'."
 msgstr ""
+"您正在发送的消息包含当前编码中不存在的字符。如果您无论如何都要继续，那些字符"
+"将被替换为 '?'。"
 
 #: src/irc/outputfilter.cpp:218
 #, kde-format
@@ -6191,7 +6212,7 @@ msgstr "%1KICK 只能在频道内起作用。"
 msgid ""
 "%1PART and %1LEAVE without parameters only work from within a channel or a "
 "query."
-msgstr "不带参数的 %1PART 和 %1LEAVE 只能在频道内起作用。"
+msgstr "不带参数的 %1PART 和 %1LEAVE 只能在频道或私聊内起作用。"
 
 #: src/irc/outputfilter.cpp:479
 #, kde-format
@@ -6222,6 +6243,7 @@ msgid ""
 "Usage: %1close [window] closes the named channel or query tab, or the "
 "current tab if none specified."
 msgstr ""
+"用法： %1close [window] 关闭指定的频道或私聊，或当前选项卡（如果没有指定）。"
 
 #: src/irc/outputfilter.cpp:655
 #, kde-format
@@ -6237,7 +6259,7 @@ msgstr "正在发送提醒“%1”到 %2。"
 #: src/irc/outputfilter.cpp:674
 #, kde-format
 msgid "%1ME only works from a channel, query or DCC chat tab."
-msgstr ""
+msgstr "%1ME 只能在频道、私聊和 DCC 聊天内使用。"
 
 #: src/irc/outputfilter.cpp:741
 #, kde-format
@@ -6247,12 +6269,12 @@ msgstr "您需要指定一个接收者。"
 #: src/irc/outputfilter.cpp:746
 #, kde-format
 msgid "You cannot open queries to channels."
-msgstr ""
+msgstr "您不能对频道发起私聊。"
 
 #: src/irc/outputfilter.cpp:752
 #, kde-format
 msgid "You need to specify a message."
-msgstr ""
+msgstr "您需要指定一条消息。"
 
 #: src/irc/outputfilter.cpp:835 src/irc/outputfilter.cpp:840
 #, kde-format
@@ -6262,7 +6284,7 @@ msgstr "发送 CTCP-%1 请求到 %2"
 #: src/irc/outputfilter.cpp:852
 #, kde-format
 msgid "Usage: %1AME [-LOCAL] text"
-msgstr ""
+msgstr "用法：%1AME  [-LOCAL] 文本"
 
 #: src/irc/outputfilter.cpp:865
 #, kde-format
@@ -6344,18 +6366,18 @@ msgstr "%1 不是一个频道。"
 #: src/irc/outputfilter.cpp:1218
 #, kde-format
 msgid "Usage: %1EXEC [-SHOWPATH] <script> [parameter list]"
-msgstr ""
+msgstr "用法：%1EXEC [-SHOWPATH] <script> [参数列表]"
 
 #: src/irc/outputfilter.cpp:1227
 #, kde-format
 msgctxt "%2 is a filesystem path to the script file"
 msgid "The script file '%1' was found at: %2"
-msgstr ""
+msgstr "脚本文件'%1'在: %2"
 
 #: src/irc/outputfilter.cpp:1234
 #, kde-format
 msgid "The script name may not contain \"../\"."
-msgstr ""
+msgstr "脚本名不能包含“../”。"
 
 #: src/irc/outputfilter.cpp:1249
 #, kde-format
@@ -6366,36 +6388,36 @@ msgstr "用法：%1RAW [OPEN | CLOSE]"
 #, kde-format
 msgctxt "%1 = Comma-separated list of nicknames"
 msgid "The notify list has been emptied (removed %1)."
-msgstr ""
+msgstr "通知列表已被清空 (移除了 %1)。"
 
 #: src/irc/outputfilter.cpp:1292
 #, kde-format
 msgid "The notify list is currently empty."
-msgstr ""
+msgstr "当前通知列表为空。"
 
 #: src/irc/outputfilter.cpp:1298
 #, kde-format
 msgctxt "%1 and %2 = Comma-separated lists of nicknames"
 msgid "Current notify list: %1 (added %2)."
-msgstr ""
+msgstr "当前通知列表：%1 (添加了 %2)。"
 
 #: src/irc/outputfilter.cpp:1302
 #, kde-format
 msgctxt "%1 and %2 = Comma-separated lists of nicknames"
 msgid "Current notify list: %1 (removed %2)."
-msgstr ""
+msgstr "当前通知列表：%1 (移除了 %2)。"
 
 #: src/irc/outputfilter.cpp:1306
 #, kde-format
 msgctxt "%1, %2 and %3 = Comma-separated lists of nicknames"
 msgid "Current notify list: %1 (added %2, removed %3)."
-msgstr ""
+msgstr "当前通知列表：%1 (添加了 %2，移除了 %3)。"
 
 #: src/irc/outputfilter.cpp:1310
 #, kde-format
 msgctxt "%1 = Comma-separated list of nicknames"
 msgid "Current notify list: %1."
-msgstr ""
+msgstr "当前通知列表：%1。"
 
 #: src/irc/outputfilter.cpp:1315 src/irc/server.cpp:3170
 #: src/irc/server.cpp:3184
@@ -6511,11 +6533,15 @@ msgid ""
 "Default Encryption Type, with the default for that setting being Electronic "
 "Codebook (ECB)."
 msgstr ""
+"用法: %1setkey <nick|channel> <key> 设置昵称或频道的加密密钥。 %1setkey "
+"<key> 在频道或私聊中时，设置其密钥。密钥识别“cbc:”和“ecb:”前缀并设置相应的块"
+"加密方式。在配置对话框中，行为 -> 连接 -> 加密 -> 默认加密类型可以更改没有前"
+"缀的默认模式，其默认值为ECB模式。"
 
 #: src/irc/outputfilter.cpp:1692
 #, kde-format
 msgid "Unable to set an encryption key for %1."
-msgstr ""
+msgstr "无法为 %1 设置加密密钥。"
 
 #: src/irc/outputfilter.cpp:1701
 #, kde-format
@@ -6607,7 +6633,7 @@ msgstr "解析 %1 为：%2"
 #: src/irc/outputfilterresolvejob.cpp:68
 #, kde-format
 msgid "Unable to resolve %1."
-msgstr ""
+msgstr "无法解析 %1。"
 
 #: src/irc/query.cpp:49
 #, kde-format
@@ -6625,41 +6651,41 @@ msgstr ""
 #: src/irc/query.cpp:410
 #, kde-format
 msgid "Do you want to close your query with %1?"
-msgstr "您想要关闭对 %1 的查询吗？"
+msgstr "您想要关闭对 %1 的私聊吗？"
 
 #: src/irc/query.cpp:411
 #, kde-format
 msgid "Close Query"
-msgstr "关闭对话"
+msgstr "关闭私聊"
 
 #: src/irc/query.cpp:453
 #, kde-format
 msgctxt "%1 = nick, %2 = hostmask"
 msgid "%1 (%2) has left this server."
-msgstr ""
+msgstr "%1 (%2) 已离开此服务器。"
 
 #: src/irc/query.cpp:461
 #, kde-format
 msgctxt "%1 = nick, %2 = hostmask, %3 = reason"
 msgid "%1 (%2) has left this server (%3)."
-msgstr ""
+msgstr "%1 (%2) 已离开此服务器 (%3)。"
 
 #: src/irc/server.cpp:265
 #, kde-format
 msgctxt "The command mentioned is executed in a shell prior to connecting."
 msgid "Running pre-connect shell command..."
-msgstr ""
+msgstr "正在运行连接前的 shell 命令..."
 
 #: src/irc/server.cpp:413
 #, kde-format
 msgid "Pre-shell command executed successfully!"
-msgstr ""
+msgstr "连接前 shell 命令执行成功！"
 
 #: src/irc/server.cpp:416 src/irc/server.cpp:428
 #, kde-format
 msgctxt "An error message from KDE or Qt is appended."
 msgid "There was a problem while executing the command: "
-msgstr ""
+msgstr "执行命令时出现问题："
 
 #: src/irc/server.cpp:417 src/irc/server.cpp:429
 #, kde-format
@@ -6669,7 +6695,7 @@ msgstr "警告"
 #: src/irc/server.cpp:476
 #, kde-format
 msgid "Looking for server %1 (port %2)..."
-msgstr ""
+msgstr "正在查找服务器 %1 (端口 %2)..."
 
 #: src/irc/server.cpp:693
 #, kde-format
@@ -6679,7 +6705,7 @@ msgstr "服务器找到，正在连接..."
 #: src/irc/server.cpp:728
 #, kde-format
 msgid "Negotiating capabilities with server..."
-msgstr ""
+msgstr "与服务器进行能力协商..."
 
 #: src/irc/server.cpp:771
 #, kde-format
@@ -6691,28 +6717,28 @@ msgstr "服务器不支持使用 %1 作为 SASL 身份验证命令，跳过 SASL
 #: src/irc/server.cpp:792
 #, kde-format
 msgid "Requesting capabilities: %1"
-msgstr ""
+msgstr "请求能力：%1"
 
 #: src/irc/server.cpp:809
 #, kde-format
 msgid "Closing capabilities negotiation."
-msgstr ""
+msgstr "关闭能力协商。"
 
 #: src/irc/server.cpp:817
 #, kde-format
 msgid "Capabilities negotiation failed: Appears not supported by server."
-msgstr ""
+msgstr "能力协商失败：看来服务器不支持。"
 
 #: src/irc/server.cpp:827
 #, kde-format
 msgid ""
 "SASL capability acknowledged by server, attempting SASL %1 authentication..."
-msgstr ""
+msgstr "服务器确认拥有 SASL 能力，正在尝试 SASL %1 认证..."
 
 #: src/irc/server.cpp:840
 #, kde-format
 msgid "SASL capability denied or not supported by server."
-msgstr ""
+msgstr "服务器拒绝或不支持 SASL 能力。"
 
 #: src/irc/server.cpp:940 src/irc/server.cpp:1048
 #, kde-format
@@ -6725,18 +6751,20 @@ msgid ""
 "Connection to server %1 (port %2) lost while waiting for user response to an "
 "SSL error. Will automatically reconnect if error is ignored."
 msgstr ""
+"在等待用户回复时，到服务器 %1（端口%2）的连接由于一个SSL错误丢失了。若忽略错"
+"误，将自动重新连接。"
 
 #: src/irc/server.cpp:961
 #, kde-format
 msgid "Connection to server %1 (port %2) lost: %3."
-msgstr ""
+msgstr "到服务器 %1（端口%2）的连接丢失：%3。"
 
 #: src/irc/server.cpp:1010
 #, kde-format
 msgid ""
 "The SSL certificate for the server %1 (port %2) failed the authenticity "
 "check."
-msgstr ""
+msgstr "服务器 %1 （端口 %2）的 SSL 证书认证失败。"
 
 #: src/irc/server.cpp:1014
 #, kde-format
@@ -6761,7 +6789,7 @@ msgstr "延时连接中止。"
 #: src/irc/server.cpp:1181
 #, kde-format
 msgid "Disconnected from %1 (port %2)."
-msgstr ""
+msgstr "断开了到服务器 %1 （端口 %2）的连接。"
 
 #: src/irc/server.cpp:1339
 #, kde-format
@@ -7884,6 +7912,7 @@ msgstr ""
 msgid ""
 "Sets KUniqueApplication::NonUniqueInstance (debug only, use with caution)"
 msgstr ""
+"Sets KUniqueApplication::NonUniqueInstance (debug only, use with caution)"
 
 #: src/mainwindow.cpp:134
 #, kde-format
@@ -8207,7 +8236,7 @@ msgstr "聚焦输入框"
 #: src/mainwindow.cpp:534
 #, kde-format
 msgid "Close &All Open Queries"
-msgstr "关闭全部打开的对话(&A)"
+msgstr "关闭全部打开的私聊 (&A)"
 
 #: src/mainwindow.cpp:543
 #, kde-format
@@ -8339,7 +8368,7 @@ msgstr "[HighLight] (%1) <%2> %3"
 #, kde-format
 msgctxt "Notification title; see Event/message in konversation.notifyrc"
 msgid "New query message from %1"
-msgstr "来自 %1 的新查询消息"
+msgstr "来自 %1 的新私聊消息"
 
 #: src/notificationhandler.cpp:164
 #, kde-format
@@ -8401,7 +8430,7 @@ msgstr "%1 更改了在 %2 中的模式：%3"
 #: src/notificationhandler.cpp:334
 #, kde-format
 msgid "%1 has started a conversation (query) with you."
-msgstr "%1 已向您打开了一个对话。"
+msgstr "%1 已向您打开了一个私聊。"
 
 #: src/notificationhandler.cpp:378
 #, kde-format
@@ -9360,7 +9389,7 @@ msgstr "获取用户列表(&U)"
 #: src/viewer/irccontextmenus.cpp:378
 #, kde-format
 msgid "Open Query"
-msgstr "打开对话"
+msgstr "打开私聊"
 
 #: src/viewer/irccontextmenus.cpp:390
 #, kde-format
@@ -9517,7 +9546,7 @@ msgstr "您想要停止忽略已选中的用户吗？"
 #, kde-format
 msgctxt "Opens a query (private message) window with the author of the topic"
 msgid "Query author"
-msgstr ""
+msgstr "私聊作者"
 
 #: src/viewer/ircinput.cpp:53
 #, kde-format
@@ -9582,7 +9611,7 @@ msgstr "粘贴"
 #: src/viewer/ircview.cpp:2225
 #, kde-format
 msgid "Open a query with %1"
-msgstr "打开一个和 %1 的对话"
+msgstr "打开一个和 %1 的私聊"
 
 #: src/viewer/ircview.cpp:2232 src/viewer/topiclabel.cpp:304
 #, kde-format
