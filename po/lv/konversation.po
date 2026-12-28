@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the konversation package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: konversation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2024-12-30 17:39+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 24.12.0\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -50,12 +51,12 @@ msgid ""
 "The command executed successfully, but did not return any output or only "
 "whitespace."
 msgstr ""
-"Komanda ir veiksmīgi izpildīta, bet neatgrieza nekādu izvade vai tikai "
-"atstarpi."
+"Komanda ir veiksmīgi izpildīta, bet neatgrieza nekādu izvadi vai tikai "
+"atstarpes."
 
 #: data/scripts/media:103
 msgid "The media script requires Python %1 or higher."
-msgstr "Multivides skriptiem nepieciešamas „Python“ %1 vai augstāka versija."
+msgstr "Multivides skriptam nepieciešama „Python“ %1 vai jaunāka versija."
 
 #: data/scripts/media:133
 msgid "An error occurred while trying to list the running media players."
@@ -120,11 +121,11 @@ msgstr "„Konversation“ multivide v%1."
 
 #: data/scripts/media:303
 msgid "Usage:"
-msgstr "Lietojums:"
+msgstr "Lietošana:"
 
 #: data/scripts/media:304
 msgid "\"/media\" - report what the first player found is playing."
-msgstr "„/media“ — norāda pirmo atrasto atskaņotāju, kas kaut ko atskaņo."
+msgstr "„/media“ — ziņo, ko atskaņo pirmais atrastais atskaņotājs."
 
 #: data/scripts/media:305
 msgid ""
@@ -169,8 +170,7 @@ msgid ""
 msgstr ""
 "„Blowfish“ bloku šifra ķēdēšanas (CBC) režīmu neatbalsta jūsu „Qt“ "
 "kriptogrāfijas arhitektūra (QCA). Iespējams, jums jāinstalē papildu QCA "
-"spraudņi. „Blowfish“ atslēgu apmaiņas atbalstu parasti nodrošina „qca-ossl“ "
-"spraudnis."
+"spraudņi. „Blowfish“ atbalstu parasti nodrošina „qca-ossl“ spraudnis."
 
 #: src/cipher.cpp:502
 #, kde-format
@@ -180,7 +180,7 @@ msgid ""
 "install an additional provider plugin for QCA. Blowfish support is usually "
 "provided by the qca-ossl plugin."
 msgstr ""
-"„Blowfish“ elektroniskā kodu grāmata (ECB) režīmu neatbalsta jūsu „Qt“ "
+"„Blowfish“ elektroniskās kodu grāmatas (ECB) režīmu neatbalsta jūsu „Qt“ "
 "kriptogrāfijas arhitektūras (QCA) instalācija. Iespējams, jums jāinstalē "
 "papildu QCA spraudņi. „Blowfish“ atbalstu parasti nodrošina „qca-ossl“ "
 "spraudnis."
@@ -198,12 +198,12 @@ msgstr "nav atļautas ziņas no ārpuses"
 #: src/common.cpp:27
 #, kde-format
 msgid "secret"
-msgstr "noslēpums"
+msgstr "slepens"
 
 #: src/common.cpp:28
 #, kde-format
 msgid "invite only"
-msgstr "tikai uzaicinājumi"
+msgstr "tikai ar uzaicinājumu"
 
 #: src/common.cpp:29
 #, kde-format
@@ -372,7 +372,7 @@ msgstr "Aizstāt ar:"
 #: src/config/chatwindowappearance_config.ui:33
 #, kde-format
 msgid "Enable &Timestamps"
-msgstr "Iekļaut &laika zīmes"
+msgstr "Ieslēgt &laikspiedolus"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: src/config/chatwindowappearance_config.ui:42
@@ -396,7 +396,7 @@ msgstr "Rādīt datuma marķieri, mainoties datumam"
 #: src/config/chatwindowappearance_config.ui:79
 #, kde-format
 msgid "Show &Backlog"
-msgstr "Rādīt &darāmo žurnālu"
+msgstr "Rādīt &vēsturi"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: src/config/chatwindowappearance_config.ui:88
@@ -477,7 +477,7 @@ msgstr "&Ceļš:"
 #: src/config/launcherentry_config.ui:39 src/identitydialog.ui:191
 #, kde-format
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_Beep)
 #: src/config/chatwindowbehaviour_config.ui:35
@@ -496,7 +496,7 @@ msgstr "Ieslēgt s&istēmas zvanu saņemtiem ASCII BEL"
 #: src/config/chatwindowbehaviour_config.ui:45
 #, kde-format
 msgid "Hide &Join/Part/Nick events"
-msgstr "Slēpj &pievienošanās/daļu/segvārdu notikumus"
+msgstr "Slēpt &pievienošanās/aiziešanas/segvārda maiņas notikumus"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_DisableExpansion)
 #: src/config/chatwindowbehaviour_config.ui:52
@@ -506,14 +506,15 @@ msgid ""
 "with '%'; for example, %B will expand to the characters needed to make a "
 "text bold."
 msgstr ""
-"Neizvērst vērtības, sūtot tekstu uz serveri. Mainīgās sākas ar „%“. "
-"Piemēram, %B izvērsīs nepieciešamās rakstzīmes, lai parādītu treknrakstu."
+"Neizvērst mainīgos, sūtot tekstu uz serveri. Mainīgie sākas ar „%“; "
+"piemēram, %B tiek izvērsts par rakstzīmēm, kas vajadzīgas, lai teksts būtu "
+"treknrakstā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DisableExpansion)
 #: src/config/chatwindowbehaviour_config.ui:55
 #, no-c-format, kde-format
 msgid "Disable variable (e.g. %C, %B, %G...) e&xpansion"
-msgstr "Izslēgt mainīgo (piemēram, %C, %B, %G...) i&zvēršanu"
+msgstr "Izslēgt mainīgo (piemēram, %C, %B, %G…) i&zvēršanu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_RedirectServerAndAppMsgToStatusPane)
 #: src/config/chatwindowbehaviour_config.ui:62
@@ -537,7 +538,7 @@ msgstr ""
 #: src/config/chatwindowbehaviour_config.ui:72
 #, kde-format
 msgid "Show raw mode characters (e.g. +o) instead of descriptions"
-msgstr "Apraktu vietā rādīt neapstrādāta režīma rakstzīmes (piemēram, +o)"
+msgstr "Aprakstu vietā rādīt neapstrādāta režīma rakstzīmes (piemēram, +o)"
 
 #. i18n: ectx: property (whatsThis), widget (KPluralHandlingSpinBox, kcfg_ScrollbackMax)
 #. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1)
@@ -575,7 +576,7 @@ msgstr ""
 #: src/config/chatwindowbehaviour_config.ui:138
 #, kde-format
 msgid "Except for watched nicks and nicks active within the"
-msgstr "Izņemot sekotos segvārdu un segvārdus, kas ir bijuši aktīvi"
+msgstr "Izņemot sekotos segvārdus un segvārdus, kas ir bijuši aktīvi"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_HideUnimportantEventsExcludeActiveThreshold)
 #: src/config/chatwindowbehaviour_config.ui:155
@@ -622,14 +623,14 @@ msgid ""
 "Inserts a remember line into the chat window when you switch to another chat "
 "window or minimize the application."
 msgstr ""
-"Tērzēšanas logā ievieto atgādinājuma rindu, kad pārslēdzaties starp "
-"tērzēšanas logiem vai minimizējiet programmu."
+"Tērzēšanas logā ievieto atgādinājuma rindu, kad pārslēdzaties uz citu "
+"tērzēšanas logu vai minimizējat lietotni."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticRememberLine)
 #: src/config/chatwindowbehaviour_config.ui:205
 #, kde-format
 msgid "Mark the last position in a chat window when it is hidden"
-msgstr "Atzīmēt pēdējo pozīciju tērzēsanas logā, kad tas ir paslēpts"
+msgstr "Atzīmēt pēdējo pozīciju tērzēšanas logā, kad tas ir paslēpts"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutomaticRememberLineOnlyOnTextChange)
 #: src/config/chatwindowbehaviour_config.ui:236
@@ -707,7 +708,7 @@ msgstr "&Darbība:"
 #: src/config/colorsappearance_config.ui:338
 #, kde-format
 msgid "Bac&klog:"
-msgstr "Da&rāmo žurnāls:"
+msgstr "&Vēsture:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel5)
 #: src/config/colorsappearance_config.ui:351
@@ -725,7 +726,7 @@ msgstr "&Personīga ziņa:"
 #: src/config/colorsappearance_config.ui:377
 #, kde-format
 msgid "&Timestamp:"
-msgstr "&Laika zīmogs:"
+msgstr "&Laikspiedols:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_10)
 #: src/config/colorsappearance_config.ui:390
@@ -894,7 +895,7 @@ msgstr "Ieslēgt automātisku atkārtotu savienošanos"
 #: src/config/connectionbehavior_config.ui:35
 #, kde-format
 msgid "Reconnect delay:"
-msgstr "Atkārtotas savienošanās noildze:"
+msgstr "Atkārtotas savienošanās aizture:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: src/config/connectionbehavior_config.ui:48
@@ -924,7 +925,7 @@ msgstr "Šifrēšana"
 #: src/config/connectionbehavior_config.ui:109
 #, kde-format
 msgid "Default encryption type:"
-msgstr "Noklusētais šifrēšanas tips:"
+msgstr "Noklusējuma šifrēšanas tips:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, kcfg_EncryptionType)
 #: src/config/connectionbehavior_config.ui:118
@@ -940,7 +941,8 @@ msgid ""
 "are saying."
 msgstr ""
 "ECB jeb elektroniskās kodu grāmatas režīmu atbalsta daudzi šifrēšanas "
-"klienti, piemēram, „FiSH“ un „Mircryption“, tomēr to kopumā uzskata par.\n"
+"klienti, piemēram, „FiSH“ un „Mircryption“, tomēr to kopumā uzskata par "
+"nedrošu.\n"
 "\n"
 "CBC jeb bloku šifra saķēdēšanas režīmu neatbalsta „FiSH“, bet to atbalsta "
 "„Mircryption“. Ja grasāties izmantot atslēgas apmaiņu, vislabāk ir vispirms "
@@ -1107,8 +1109,8 @@ msgid ""
 "If this option enabled dcc transfers for IPv6 connections will be done over "
 "IPv4 interface set here"
 msgstr ""
-"Ja ir ieslēgta šī opcijas IPv6 savienojumu DCC sūtījumi notiks, izmantojot "
-"te norādīto IPv4 saskarni."
+"Ja ir ieslēgta šī opcija, IPv6 savienojumu DCC pārsūtīšana notiks, "
+"izmantojot te norādīto IPv4 saskarni"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DccIPv4Fallback)
 #: src/config/dcc_configui.ui:127
@@ -1169,7 +1171,7 @@ msgstr "uz"
 #: src/config/dcc_configui.ui:307
 #, kde-format
 msgid "Enable specific p&orts for DCC chat:"
-msgstr "Ieslēgt specifiskus p&portus DCC tērzēšanai:"
+msgstr "Ieslēgt noteiktus p&ortus DCC tērzēšanai:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CustomTextFont)
 #: src/config/fontappearance_config.ui:28
@@ -1193,7 +1195,7 @@ msgstr "Ciļņu josla:"
 #: src/config/fontappearance_config.ui:76
 #, kde-format
 msgid "Show MOTD (Message Of The Day) message in fixed font"
-msgstr "Rādīt MOTD (dienas ziņas) ziņas fiksētā izmērā"
+msgstr "Rādīt MOTD (dienas ziņas) ziņas fiksēta platuma fontā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_FixedMOTD)
 #: src/config/fontappearance_config.ui:79
@@ -1247,7 +1249,7 @@ msgstr "Sistēmas ikonu joslas ikona kļūst „aktīva“, kad logs ir aizvērt
 #: src/config/generalbehavior_configui.ui:85
 #, kde-format
 msgid "Hide window on startup"
-msgstr "Ieslēdzoties slēpt logus"
+msgstr "Palaižot slēpt logu"
 
 #. i18n: ectx: property (title), widget (QGroupBox, middleLabel)
 #: src/config/generalbehavior_configui.ui:95
@@ -1283,7 +1285,7 @@ msgstr "Kā čaulā ar pabeigšanas lauciņu"
 #: src/config/generalbehavior_configui.ui:133
 #, kde-format
 msgid "Suffi&x at start of line:"
-msgstr "&Rindas sākuma  sufikss:"
+msgstr "&Rindas sākuma sufikss:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: src/config/generalbehavior_configui.ui:151
@@ -1364,13 +1366,13 @@ msgstr "&Vienmēr izcelt savu pašreizējo segvārdu:"
 #: src/config/highlight_configui.ui:63
 #, kde-format
 msgid "Always highlight own &lines:"
-msgstr "Vienmēr iekrāsot savas &rindas:"
+msgstr "Vienmēr izcelt savas &rindas:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: src/config/highlight_configui.ui:118
 #, kde-format
 msgid "Highlight List"
-msgstr "Iekrāsojuma saraksts"
+msgstr "Izcēlumu saraksts"
 
 #. i18n: ectx: property (text), widget (HighlightTreeWidget, highlightListView)
 #: src/config/highlight_configui.ui:145
@@ -1531,7 +1533,7 @@ msgstr "Personīga ziņa"
 #: src/irc/inputfilter.cpp:1756 src/viewer/ignorelistviewitem.cpp:40
 #, kde-format
 msgid "Invite"
-msgstr "Uzaiciājums"
+msgstr "Uzaicinājums"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeAllButton)
 #: src/config/ignore_configui.ui:144
@@ -1559,9 +1561,7 @@ msgstr ""
 #, kde-format
 msgid ""
 "Enabling this will cause the input box to grow vertically when it fills up."
-msgstr ""
-"Šī iespējas ieslēgšana liks ievades lauciņam paplašināties vertikāli, lai "
-"atbrīvotu vietu."
+msgstr "Ja ieslēgts, ievades lauciņš, tam piepildoties, palielinās vertikāli."
 
 #. i18n: ectx: label, entry, group (General Options)
 #: src/config/konversation.kcfg:266
@@ -1593,19 +1593,19 @@ msgstr "Kanāli un personīgi ziņojumi ar notikumiem"
 #: src/config/konversation.kcfg:577
 #, kde-format
 msgid "Open Watched Nicks tab at application startup"
-msgstr "Atvērt „Sekotos segvārdus“, ieslēdzot programmu"
+msgstr "Atvērt „Sekotos segvārdus“, ieslēdzot lietotni"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowLauncherEntryCount)
 #: src/config/launcherentry_config.ui:29
 #, kde-format
 msgid "&Enable Display of Unseen Events Count On Launcher Entry"
-msgstr "&Ieslēgt neapskatītos notikumus uz palaidēja ieraksta"
+msgstr "&Rādīt neredzēto notikumu skaitu uz palaidēja ieraksta"
 
 #. i18n: ectx: property (text), widget (QLabel, modeLbl)
 #: src/config/launcherentry_config.ui:45
 #, kde-format
 msgid "Count &mode:"
-msgstr "Skaita &režīms"
+msgstr "Skaita &režīms:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, countedEventsGroupBox)
 #: src/config/launcherentry_config.ui:72
@@ -1643,7 +1643,7 @@ msgstr "Šobrīd izmantotais segvārds"
 #: src/config/tabnotifications_config.ui:156
 #, kde-format
 msgid "Highlight"
-msgstr "Izcēlumi"
+msgstr "Izcēlums"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_LauncherEntryCountUseChannelEvents)
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_TabNotificationsEvents)
@@ -1672,8 +1672,8 @@ msgid ""
 "Application events occur in Konsole tabs, the DCC Status tab and other "
 "application tabs not used directly for chatting."
 msgstr ""
-"Programmas notikumi notiek „Konsole“ cilnēs, DCC statusa cilnē un citās "
-"programmas cilnēs, kas netiek tiešā veidā izmantotas tērzēšanai."
+"Lietotnes notikumi notiek „Konsole“ cilnēs, DCC statusa cilnē un citās "
+"lietotnes cilnēs, kas netiek tiešā veidā izmantotas tērzēšanai."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LauncherEntryCountUseSystem)
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabNotificationsSystem)
@@ -1681,7 +1681,7 @@ msgstr ""
 #: src/config/tabnotifications_config.ui:126
 #, kde-format
 msgid "Application event"
-msgstr "Programmas notikums"
+msgstr "Lietotnes notikums"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_Log)
 #: src/config/log_config.ui:24
@@ -1694,13 +1694,13 @@ msgstr "&Ieslēgt žurnālu"
 #, kde-format
 msgid "Only log private conversations (queries, DCC chats)"
 msgstr ""
-"Žurnālā saglabāt tikai privātās sarunas (privātās ziņās, DCC tērzēšanu)"
+"Žurnālā saglabāt tikai privātās sarunas (personīgās ziņas, DCC tērzēšanu)"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LowerLog)
 #: src/config/log_config.ui:40
 #, kde-format
 msgid "Enable &lower case logfile names"
-msgstr "Ieslēgt žurnāla datnes ar &mazo burtu"
+msgstr "Žurnāla datņu nosaukumus rakstīt ar &mazajiem burtiem"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AddHostnameToLog)
 #: src/config/log_config.ui:47
@@ -1847,7 +1847,7 @@ msgstr "Par &personīgu aktivitāti"
 #: src/config/osd_configui.ui:162
 #, kde-format
 msgid "On &Join/Part events"
-msgstr "Par &pievienojās/atstāja notikumiem"
+msgstr "Par &pievienošanās/aiziešanas notikumiem"
 
 #. i18n: ectx: property (title), widget (QGroupBox, kcfg_OSDUseCustomColors)
 #: src/config/osd_configui.ui:175
@@ -1878,7 +1878,7 @@ msgstr "&Citi iestatījumi"
 #: src/config/osd_configui.ui:239
 #, kde-format
 msgid "&Duration:"
-msgstr "&Ilgums"
+msgstr "&Ilgums:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
 #: src/config/osd_configui.ui:252
@@ -2013,7 +2013,7 @@ msgstr "Cilnes"
 #: src/config/settingsdialog.cpp:102
 #, kde-format
 msgid "General Behavior"
-msgstr "Pamata uzvedība"
+msgstr "Vispārīga uzvedība"
 
 #: src/config/settingsdialog.cpp:107
 #, kde-format
@@ -2044,12 +2044,12 @@ msgstr "Segvārdu saraksts"
 #: src/config/settingsdialog.cpp:127
 #, kde-format
 msgid "Command Aliases"
-msgstr "Komandas aizstājējvārds"
+msgstr "Komandu sinonīmi"
 
 #: src/config/settingsdialog.cpp:133 src/mainwindow.cpp:521
 #, kde-format
 msgid "Auto Replace"
-msgstr "Automātiski aizvietot"
+msgstr "Automātiska aizstāšana"
 
 #: src/config/settingsdialog.cpp:139
 #, kde-format
@@ -2086,7 +2086,7 @@ msgstr "Palaišanas ieraksts"
 #: src/config/settingsdialog.cpp:186
 #, kde-format
 msgid "Warning Dialogs"
-msgstr "Brīdinājuma lodziņi"
+msgstr "Brīdinājuma dialoglodziņi"
 
 #. i18n: ectx: property (title), widget (QGroupBox, lookGBox)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox4)
@@ -2120,8 +2120,8 @@ msgid ""
 "If you select this, the colors you chose in the Highlights preferences page "
 "will override the colors for \"Current nick used\" and \"Highlight\"."
 msgstr ""
-"Ja šo atlasījāt, izvēlētās krāsas izcēlumu iestatījumu lapā pārņems "
-"prioritāti pār „Šobrīd izmantotais segvārds“ un „Izcēlumi„ krāsām."
+"Ja to atlasīsiet, izcēlumu iestatījumu lapā izvēlētās krāsas pārņems "
+"prioritāti pār „Šobrīd izmantotais segvārds“ un „Izcēlums“ krāsām."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TabNotificationsOverride)
 #: src/config/tabnotifications_config.ui:211
@@ -2239,7 +2239,7 @@ msgstr "Vai vēlaties noņemt %1?"
 #: src/config/theme_config.cpp:291
 #, kde-format
 msgid "Remove Theme"
-msgstr "Noņem motīvu"
+msgstr "Noņemt motīvu"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, Theme_ConfigUI)
 #: src/config/theme_configui.ui:14
@@ -2251,13 +2251,13 @@ msgstr "Motīva_konfigurācija"
 #: src/config/theme_configui.ui:28
 #, kde-format
 msgid "G&et New Themes..."
-msgstr "&Iegūt jaunus motīvus..."
+msgstr "&Iegūt jaunus motīvus…"
 
 #. i18n: ectx: property (text), widget (QPushButton, installButton)
 #: src/config/theme_configui.ui:35
 #, kde-format
 msgid "I&nstall from File..."
-msgstr "&Instalēt no datnes..."
+msgstr "&Instalēt no datnes…"
 
 #. i18n: ectx: property (text), widget (QPushButton, removeButton)
 #: src/config/theme_configui.ui:45
@@ -2319,7 +2319,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... a channel invitation is received"
-msgstr "... saņemts kanāla uzaicinājums"
+msgstr "… saņemts kanāla uzaicinājums"
 
 #: src/config/warnings_config.cpp:145
 #, kde-format
@@ -2327,7 +2327,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... saving a log file would save only the visible portion"
-msgstr "... žurnāla datnes saglabāšana saglabā tikai redzamo daļu"
+msgstr "… žurnāla datnes saglabāšana saglabā tikai redzamo daļu"
 
 #: src/config/warnings_config.cpp:148
 #, kde-format
@@ -2335,7 +2335,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... a log file is about to be deleted"
-msgstr "... žurnāla datne tiks dzēsta"
+msgstr "… žurnāla datne tiks dzēsta"
 
 #: src/config/warnings_config.cpp:151
 #, kde-format
@@ -2345,8 +2345,7 @@ msgctxt ""
 msgid ""
 "... an open query exists for a nickname that has just been marked as ignored"
 msgstr ""
-"... pastāv atvērta personīga ziņa segvārdam, kas tikko ir marķēts kā "
-"ignorējams"
+"… pastāv atvērta personīga ziņa segvārdam, kas tikko ir marķēts kā ignorējams"
 
 #: src/config/warnings_config.cpp:154
 #, kde-format
@@ -2354,7 +2353,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... switching a connection to a different server in the same network"
-msgstr "... savienojuma pārslēgšana uz citu serveri tajā pašā tīklā"
+msgstr "… savienojuma pārslēgšana uz citu serveri tajā pašā tīklā"
 
 #: src/config/warnings_config.cpp:157
 #, kde-format
@@ -2362,7 +2361,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... creating a new connection to an already connected network"
-msgstr "... jauna savienojuma izveidošana jau savienotā tīklā"
+msgstr "… jauna savienojuma izveidošana jau savienotā tīklā"
 
 #: src/config/warnings_config.cpp:160
 #, kde-format
@@ -2370,7 +2369,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing a server tab"
-msgstr "... servera cilnes aizvēršana"
+msgstr "… servera cilnes aizvēršana"
 
 #: src/config/warnings_config.cpp:163
 #, kde-format
@@ -2378,7 +2377,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing a channel tab"
-msgstr "... kanāla cilnes aizvēršana"
+msgstr "… kanāla cilnes aizvēršana"
 
 #: src/config/warnings_config.cpp:166
 #, kde-format
@@ -2386,7 +2385,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing a query tab"
-msgstr "... personīgas ziņas cilnes aizvēršana"
+msgstr "… personīgas ziņas cilnes aizvēršana"
 
 #: src/config/warnings_config.cpp:169
 #, kde-format
@@ -2394,7 +2393,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing a DCC Chat tab"
-msgstr "... DCC tērzēšanas cilnes aizvēršana"
+msgstr "… DCC tērzēšanas cilnes aizvēršana"
 
 #: src/config/warnings_config.cpp:172
 #, kde-format
@@ -2403,7 +2402,7 @@ msgctxt ""
 "concludes sentence \"Show a warning dialog when...\""
 msgid ""
 "... a source for the channel list cannot be determined from the current tab"
-msgstr "... kanālu saraksta avotu nevar noteikt no pašreizējās cilnes"
+msgstr "… kanālu saraksta avotu nevar noteikt no pašreizējās cilnes"
 
 #: src/config/warnings_config.cpp:175
 #, kde-format
@@ -2411,7 +2410,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... you have chosen to hide the menu bar"
-msgstr "... jūs izvēlējāties paslēpt izvēļņu joslu"
+msgstr "… jūs izvēlējāties paslēpt izvēļņu joslu"
 
 #: src/config/warnings_config.cpp:178
 #, kde-format
@@ -2420,8 +2419,7 @@ msgctxt ""
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... a channel listing may cause disconnection due to the download size"
 msgstr ""
-"... kanālu uzskaitīšanas var likt atslēgties no servera lejupielādes izmēra "
-"dēļ"
+"… kanālu saraksta saņemšana var izraisīt atvienošanos lejupielādes apjoma dēļ"
 
 #: src/config/warnings_config.cpp:181
 #, kde-format
@@ -2429,7 +2427,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... pasting large portions of text"
-msgstr "... lielu teksta daļu ielīmēšana"
+msgstr "… lielu teksta daļu ielīmēšana"
 
 #: src/config/warnings_config.cpp:184
 #, kde-format
@@ -2437,7 +2435,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... quitting Konversation via the tray icon"
-msgstr "... izejat no „Konversation“, izmantojot ikonu sistēmas ikonu joslā"
+msgstr "… izejat no „Konversation“, izmantojot ikonu sistēmas ikonu joslā"
 
 #: src/config/warnings_config.cpp:187
 #, kde-format
@@ -2445,7 +2443,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... you have chosen to ignore a nickname"
-msgstr "... jūs izvēlējāties ignorēt segvārdu"
+msgstr "… jūs izvēlējāties ignorēt segvārdu"
 
 #: src/config/warnings_config.cpp:190
 #, kde-format
@@ -2453,7 +2451,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... you have chosen to stop ignoring a nickname"
-msgstr "... jūs izvēlējāties beigt ignorēt segvārdu"
+msgstr "… jūs izvēlējāties beigt ignorēt segvārdu"
 
 #: src/config/warnings_config.cpp:193
 #, kde-format
@@ -2461,7 +2459,7 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... quitting Konversation while DCC file transfers are active"
-msgstr "... izejat no „Konversation“, kamēr ir aktīva DCC datņu pārsūtīšana"
+msgstr "… izejat no „Konversation“, kamēr ir aktīva DCC datņu pārsūtīšana"
 
 #: src/config/warnings_config.cpp:196
 #, kde-format
@@ -2470,7 +2468,7 @@ msgctxt ""
 "concludes sentence \"Show a warning dialog when...\""
 msgid ""
 "... some characters in a message are incompatible with the active encoding"
-msgstr "... dažas ziņas rakstzīmes nav saderīgas ar ieslēgto kodējumu"
+msgstr "… dažas ziņas rakstzīmes nav saderīgas ar ieslēgto kodējumu"
 
 #: src/config/warnings_config.cpp:199
 #, kde-format
@@ -2478,13 +2476,13 @@ msgctxt ""
 "@item:inlistbox Checkbox item, determines whether warning dialog is shown; "
 "concludes sentence \"Show a warning dialog when...\""
 msgid "... closing the window will minimize to the system tray"
-msgstr "... šī loga aizvēršana to minimizēs uz sistēmas ikonu joslu"
+msgstr "… šī loga aizvēršana to minimizēs uz sistēmas ikonu joslu"
 
 #. i18n: ectx: property (text), widget (QTreeWidget, dialogListView)
 #: src/config/warnings_configui.ui:29
 #, kde-format
 msgid "Show a warning dialog when..."
-msgstr "Rādīt brīdinājuma lodziņu, kad..."
+msgstr "Rādīt brīdinājuma dialoglodziņu, kad…"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_UseNotify)
 #: src/config/watchednicknames_configui.ui:24
@@ -2501,10 +2499,10 @@ msgid ""
 msgstr ""
 "<qt>\n"
 "<p>\n"
-"Kad ir ieslēgts segvārdu sekotājs, saņemsiet paziņojumu, ja norādītais "
-"segvārds parādīsies <b>Sekotie tīkli/segvārdi</b> sarakstā vai to atstās.</"
-"p>\n"
-"<p>Varat arī atvērt <b>Skatīto segvārdu</b> logu, lai redzētu visu sekoto "
+"Kad ir ieslēgts segvārdu sekotājs, saņemsiet paziņojumu, kad sarakstā "
+"<b>Sekotie tīkli/segvārdi</b> norādītie segvārdi pieslēgsies tīklam vai "
+"atslēgsies.</p>\n"
+"<p>Varat arī atvērt <b>Sekoto segvārdu</b> logu, lai redzētu visu sekoto "
 "segvārdu statusu.</p>\n"
 "</qt>"
 
@@ -2528,7 +2526,7 @@ msgstr ""
 #: src/config/watchednicknames_configui.ui:40
 #, kde-format
 msgid "Show Watched Nicks tab on &application startup"
-msgstr "Rādīt „Sekoto segvārdu“ cilni, &palaižot programmu"
+msgstr "Rādīt „Sekoto segvārdu“ cilni, &palaižot lietotni"
 
 #. i18n: ectx: property (whatsThis), widget (QLabel, notifyActionLabel)
 #: src/config/watchednicknames_configui.ui:66
@@ -2547,10 +2545,10 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"<p>Veicot dubultklikšķi uz segvārda <b>Skatīto segvārdu</b> logā, šo\n"
+"<p>Veicot dubultklikšķi uz segvārda <b>Sekoto segvārdu</b> logā, šo\n"
 "komandu ievieto servera loga <b>Ievades rindā</b>.</p>\n"
 "<p>Komandā varat lietot šādus vietturus:</p><ul>\n"
-"<li>%u: uz segvārda ir veikts dubultklikšķis.</li>\n"
+"<li>%u: segvārds, uz kura veikts dubultklikšķis.</li>\n"
 "<li>%K: servera parole.</li>\n"
 "<li>%n: nosūtīt komandu tiešā veidā uz serveri, bet ne uz ievades rindu.</li>"
 "\"\n"
@@ -2580,10 +2578,10 @@ msgid ""
 "</qt>"
 msgstr ""
 "<qt>\n"
-"<p>Veicot dubultklikšķi uz segvārda <b>Skatīto segvārdu</b> logā, šo\n"
+"<p>Veicot dubultklikšķi uz segvārda <b>Sekoto segvārdu</b> logā, šo\n"
 "komandu ievieto servera loga <b>Ievades rindā</b>.</p>\n"
 "<p>Komandā varat lietot šādus vietturus:</p><ul>\n"
-"<li>%u: uz segvārda ir veikts dubultklikšķis.</li>\n"
+"<li>%u: segvārds, uz kura veikts dubultklikšķis.</li>\n"
 "<li>%K: servera parole.</li>\n"
 "<li>%n: nosūtīt komandu tiešā veidā uz serveri, bet ne uz ievades rindu.</"
 "li>\n"
@@ -2623,7 +2621,7 @@ msgstr "Informācija"
 #, kde-format
 msgid "Network is down, will reconnect automatically when it is back up."
 msgstr ""
-"Tīkls nedarbojas, programma automātiski savienosies, kad tas būs pieejams."
+"Tīkls nedarbojas, lietotne automātiski savienosies, kad tas būs pieejams."
 
 #: src/connectionmanager.cpp:252
 #, kde-format
@@ -2688,8 +2686,8 @@ msgid ""
 "You are presently connected to %1 via '%2' (port %3). Do you want to switch "
 "to '%4' (port %5) instead?"
 msgstr ""
-"Šobrīd jūs esat savienojies ar „%1“ caur „%2“ (ports: %3). Vai vēlaties tā "
-"vietā pārslēgties uz „%4“ (ports: %5)?"
+"Šobrīd ir izveidots savienojums ar „%1“ caur „%2“ (ports: %3). Vai vēlaties "
+"tā vietā pārslēgties uz „%4“ (ports: %5)?"
 
 #: src/connectionmanager.cpp:534
 #, kde-format
@@ -2709,7 +2707,7 @@ msgstr "Ierakstiet savu <b>Īsto vārdu</b>.<br/>"
 #: src/connectionmanager.cpp:583
 #, kde-format
 msgid "Please provide at least one <b>Nickname</b>.<br/>"
-msgstr "Norādiet vismaz vienu <b>Iesauku</b>.<br/>"
+msgstr "Norādiet vismaz vienu <b>segvārdu</b>.<br/>"
 
 #: src/connectionmanager.cpp:591
 #, kde-format
@@ -2724,7 +2722,7 @@ msgstr "Identitātes iestatījumi"
 #: src/connectionmanager.cpp:593
 #, kde-format
 msgid "Edit Identity..."
-msgstr "Rediģēt identitāti..."
+msgstr "Rediģēt identitāti…"
 
 #: src/dbus.cpp:164
 #, kde-format
@@ -2750,7 +2748,7 @@ msgstr "Neizdevās nosūtīt DCC %1 pieprasījumu partnerim caur IRC serveri."
 #: src/dcc/chat.cpp:118 src/dcc/transfersend.cpp:374
 #, kde-format
 msgid "Awaiting acceptance by remote user..."
-msgstr "Gaida attālinātā lietotāja piekrišanu..."
+msgstr "Gaida attālinātā lietotāja piekrišanu…"
 
 #: src/dcc/chat.cpp:147
 #, kde-format
@@ -2823,7 +2821,7 @@ msgstr "Neizdevās atvērt ligzdu, lai klausītos: %1"
 #, kde-format
 msgctxt "%1=dcc extension like Chat or Whiteboard,%2=partnerNick, %3=port"
 msgid "Offering DCC %1 connection to %2 on port %3..."
-msgstr "Piedāvā DCC %1 savienojumu ar %2, izmantojot portu %3..."
+msgstr "Piedāvā DCC %1 savienojumu ar %2, izmantojot portu %3…"
 
 #: src/dcc/chat.cpp:430
 #, kde-format
@@ -2842,13 +2840,13 @@ msgstr "Tērzēšana"
 msgctxt ""
 "%1=extension like Chat or Whiteboard ,%2 = nickname, %3 = IP, %4 = port"
 msgid "Establishing DCC %1 connection to %2 (%3:%4)..."
-msgstr "Izveidot DCC %1 savienojumu ar %2 (%3:%4)..."
+msgstr "Izveido DCC %1 savienojumu ar %2 (%3:%4)…"
 
 #: src/dcc/chat.cpp:481
 #, kde-format
 msgctxt "%1=extension like Chat or Whiteboard, %2 = partnerNick"
 msgid "Established DCC %1 connection to %2."
-msgstr "Izveido DCC %1 savienojumu ar %2."
+msgstr "Izveidots DCC %1 savienojums ar %2."
 
 #: src/dcc/chat.cpp:488 src/dcc/transfersend.cpp:570
 #, kde-format
@@ -2864,7 +2862,7 @@ msgstr "Nevarēja pieņemt klientu."
 #, kde-format
 msgctxt "%1=dcc extension as Chat or Whiteboard, %2=partnerNick"
 msgid "Established DCC %1 connection to %2."
-msgstr "Izveido DCC %1 savienojumu ar %2."
+msgstr "Izveidots DCC %1 savienojums ar %2."
 
 #: src/dcc/chat.cpp:577
 #, kde-format
@@ -2917,12 +2915,12 @@ msgstr "Noklusējums ( %1 )"
 #: src/dcc/chatcontainer.cpp:251 src/irc/outputfilter.cpp:2002
 #, kde-format
 msgid "Usage"
-msgstr "Lietojums"
+msgstr "Lietošana"
 
 #: src/dcc/chatcontainer.cpp:251 src/irc/outputfilter.cpp:676
 #, kde-format
 msgid "Usage: %1ME text"
-msgstr "Lietojums: %1ME teksts"
+msgstr "Lietošana: %1ME teksts"
 
 #: src/dcc/chatcontainer.cpp:264
 #, kde-format
@@ -2974,7 +2972,7 @@ msgstr "Aizvērt šo logu bez izmaiņām"
 #: src/dcc/resumedialog.cpp:48
 #, kde-format
 msgid "DCC Receive Question"
-msgstr "DCC saņemt jautājumu"
+msgstr "DCC saņemšanas jautājums"
 
 #: src/dcc/resumedialog.cpp:96
 #, kde-format
@@ -2989,7 +2987,7 @@ msgstr "Ieteikt &jaunu datnes nosaukumu"
 #: src/dcc/resumedialog.cpp:111
 #, kde-format
 msgid "Use as new default download folder"
-msgstr "Izmantot jaunu noklusējuma lejupielāžu mapi"
+msgstr "Izmantot kā jauno noklusējuma lejupielāžu mapi"
 
 #: src/dcc/resumedialog.cpp:122
 #, kde-format
@@ -3009,17 +3007,17 @@ msgstr "Statuss"
 #: src/dcc/transferdetailedinfopanel.cpp:35
 #, kde-format
 msgid "Details"
-msgstr "Informācija"
+msgstr "Sīkāka informācija"
 
 #: src/dcc/transferdetailedinfopanel.cpp:127
 #, kde-format
 msgid "DCC Send"
-msgstr "DCC sūtīt"
+msgstr "DCC sūtīšana"
 
 #: src/dcc/transferdetailedinfopanel.cpp:127
 #, kde-format
 msgid "DCC Receive"
-msgstr "DCC saņemt"
+msgstr "DCC saņemšana"
 
 #: src/dcc/transferdetailedinfopanel.cpp:130
 #, kde-format
@@ -3356,7 +3354,7 @@ msgstr "A&tcelt"
 #: src/dcc/transferpanel.cpp:78
 #, kde-format
 msgid "Abort the transfer(s)"
-msgstr "Atcelt sūtīšanu(as)"
+msgstr "Atcelt pārsūtīšanu(-as)"
 
 #: src/dcc/transferpanel.cpp:80
 #, kde-format
@@ -3377,7 +3375,7 @@ msgstr "Notīrīt atlasītos vienumus"
 #: src/dcc/transferpanel.cpp:83
 #, kde-format
 msgid "Clear Completed"
-msgstr "Notīrīt pabeigto"
+msgstr "Notīrīt pabeigtos"
 
 #: src/dcc/transferpanel.cpp:84
 #, kde-format
@@ -3493,7 +3491,7 @@ msgid ""
 "Could not send Reverse DCC SEND acknowledgement to the partner via the IRC "
 "server."
 msgstr ""
-"Neizdevās nosūtīt reverso DCC SENT apstiprinājumu partnerim, izmantojot IRC "
+"Neizdevās nosūtīt reverso DCC SEND apstiprinājumu partnerim, izmantojot IRC "
 "serveri."
 
 #: src/dcc/transferrecv.cpp:593
@@ -3511,13 +3509,13 @@ msgstr "Gaida attālinātās ierīces piekrišanu"
 msgid ""
 "Could not send DCC RECV resume request to the partner via the IRC server."
 msgstr ""
-"Nevarēja nosūtīt DVV RECV turpināšanas pieprasījumu partnerim, izmantojot "
+"Nevarēja nosūtīt DCC RECV turpināšanas pieprasījumu partnerim, izmantojot "
 "IRC serveri."
 
 #: src/dcc/transferrecv.cpp:637
 #, kde-format
 msgid "Unexpected response from remote host"
-msgstr "Negaidīt atbilde no attālinātā resursdatora"
+msgstr "Negaidīta atbilde no attālā resursdatora"
 
 #: src/dcc/transferrecv.cpp:697 src/dcc/transfersend.cpp:455
 #, kde-format
@@ -3561,8 +3559,8 @@ msgid ""
 ">Please enter a filename to be presented to the receiver, or cancel the dcc "
 "transfer</qt>"
 msgstr ""
-"<qt>Datnei, kuru adresējat <i>%1</i>, nav datnes nosaukuma.<br/>Ievadiet "
-"datnes nosaukumu, kas parādīsies saņēmējam, vai atceliet DCC sūtīšanu</qt>"
+"<qt>Datnei, kuru sūtāt lietotājam <i>%1</i>, nav nosaukuma.<br/>Ievadiet "
+"datnes nosaukumu, kas parādīsies saņēmējam, vai atceliet DCC pārsūtīšanu</qt>"
 
 #: src/dcc/transfersend.cpp:197
 #, kde-format
@@ -3597,7 +3595,8 @@ msgstr "Neizdevās nosūtīt DCC SEND pieprasījumu partnerim caur IRC serveri."
 #: src/dcc/transfersend.cpp:602
 #, kde-format
 msgid "The operation was successful. Should never happen in an error dialog."
-msgstr "Darbība ir beigusies veiksmīgi. Tā nevajadzētu notikt kļūdas lodziņā."
+msgstr ""
+"Darbība ir beigusies veiksmīgi. Tam nevajadzētu notikt kļūdas dialoglodziņā."
 
 #: src/dcc/transfersend.cpp:605
 #, kde-format
@@ -3766,7 +3765,7 @@ msgstr "Notīrīt attēlu"
 #: src/dcc/whiteboardtoolbar.cpp:35 src/viewer/logfilereader.cpp:38
 #, kde-format
 msgid "Save As..."
-msgstr "Saglabāt kā..."
+msgstr "Saglabāt kā…"
 
 #: src/dcc/whiteboardtoolbar.cpp:38
 #, kde-format
@@ -3781,7 +3780,7 @@ msgstr "Zīmēt taisnu līniju"
 #: src/dcc/whiteboardtoolbar.cpp:49
 #, kde-format
 msgid "Draw a rectangle"
-msgstr "Zīmēt kvadrātu"
+msgstr "Zīmēt taisnstūri"
 
 #: src/dcc/whiteboardtoolbar.cpp:55
 #, kde-format
@@ -3928,8 +3927,8 @@ msgid ""
 "This identity is in use, if you remove it the network settings using it will "
 "fall back to the default identity. Should it be deleted anyway?"
 msgstr ""
-"Šo identitāti programma šobrīd lieto, ja to noņemsiet, izmantotie tīkla "
-"iestatījumi atgriezīsies pie noklusējuma identitātes. Vai turpināt dzēst?"
+"Šī identitāte tiek lietota; ja to noņemsiet, tīkla iestatījumi, kas to "
+"izmanto, atgriezīsies pie noklusējuma identitātes. Vai tomēr to dzēst?"
 
 #: src/identitydialog.cpp:321
 #, kde-format
@@ -3969,8 +3968,7 @@ msgstr "„Ident“ nevar saturēt atstarpes."
 #: src/identitydialog.cpp:463
 #, kde-format
 msgid "NickServ may not function with auto join;  SASL is recommended."
-msgstr ""
-"„NickServ“ var nefunkcionēt ar automātisko pievienošanos. Iesakām SALS."
+msgstr "„NickServ“ var nedarboties ar automātisko pievienošanos; iesakām SASL."
 
 #: src/identitydialog.cpp:470
 #, kde-format
@@ -3978,8 +3976,7 @@ msgid ""
 "The password entered here will override the one set in the server settings, "
 "if any."
 msgstr ""
-"Te ievadītajai parolei būs priekšroka pār servera iestatījumos norādīto, ja "
-"attiecināms."
+"Te ievadītā parole pārdefinēs servera iestatījumos norādīto, ja tāda ir."
 
 #: src/identitydialog.cpp:481
 #, kde-format
@@ -3993,8 +3990,8 @@ msgid ""
 "Certificate-based authentication forces SSL to be enabled for a connection, "
 "overriding any server settings."
 msgstr ""
-"Sertifikātos balstīta autentifikācija piespiež SSL ieslēgties savienojumam, "
-"pārrakstot pārējos servera iestatījumus."
+"Autentifikācija ar sertifikātu liek savienojumam ieslēgt SSL, pārdefinējot "
+"jebkurus servera iestatījumus."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/identitydialog.ui:37
@@ -4067,7 +4064,7 @@ msgid ""
 "Service name can be <b><i>nickserv</i></b> or a network-dependent name such "
 "as <b><i>nickserv@services.dal.net</i></b>"
 msgstr ""
-"Servisa nosaukums var būt <b><i>nickserv</i></b> vai no tīkla atkarīgs "
+"Pakalpojuma nosaukums var būt <b><i>nickserv</i></b> vai no tīkla atkarīgs "
 "nosaukums, piemēram, <b><i>nickserv@services.dal.net</i></b>"
 
 #. i18n: ectx: property (text), widget (QLabel, nickservCommandLabel)
@@ -4117,13 +4114,13 @@ msgstr ""
 #: src/identitydialog.ui:336
 #, kde-format
 msgid "Mark the last position in chat windows when going away"
-msgstr "Atcerēties pēdējo tērzēšanas logu pozīciju, kad aizeju"
+msgstr "Aizejot prom, atzīmēt pēdējo pozīciju tērzēšanas logos"
 
 #. i18n: ectx: property (text), widget (QLabel, awayMessageLabel)
 #: src/identitydialog.ui:343
 #, kde-format
 msgid "Default away message:"
-msgstr "Noklusētais prombūtnes ziņojums:"
+msgstr "Noklusējuma prombūtnes ziņojums:"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, m_awayMessageEdit)
 #: src/identitydialog.ui:353
@@ -4133,7 +4130,7 @@ msgid ""
 "entered as an argument to the <b>/away</b> or <b>/aaway</b> commands, and "
 "also when Global Away is toggled from the menu or via the keyboard shortcut."
 msgstr ""
-"Te ievadīto tekstu programma izmantos, ja nenorādīsiet parametrus <b>/away</"
+"Te ievadīto tekstu lietotne izmantos, ja nenorādīsiet parametrus <b>/away</"
 "b> vai <b>/aaway</b> komandai, kā arī, kad tiks ieslēgta globāla prombūtne "
 "izvēlnē vai ar tastatūras saīsni."
 
@@ -4156,9 +4153,9 @@ msgid ""
 "wish to automatically change your nickname when going away, leave blank."
 msgstr ""
 "Ievadiet segvārdu, kas norāda, ka esat prom. Vienmēr, kad palaidīsiet <b>/"
-"away msg</b> komandu jebkurā kanālā, kuram pievienojaties ar šo identitāti "
-"„Konversation“ automātiski nomainīs segvārdu un prombūtnes segvārdu. Citi "
-"lietotāji uzreiz varēs noteikt, ka esat prom no datora. Ikreiz, kad "
+"away msg</b> komandu jebkurā kanālā, kuram pievienojāties ar šo identitāti, "
+"„Konversation“ automātiski nomainīs jūsu segvārdu uz prombūtnes segvārdu. "
+"Citi lietotāji uzreiz varēs noteikt, ka esat prom no datora. Ikreiz, kad "
 "palaidīsiet <b>/away</b> komandu jebkurā kanālā, kurā esat prombūtnē, "
 "„Konversation“ automātiski nomainīs segvārdu atpakaļ uz sākotnējo. Ja "
 "nevēlaties automātiski mainīt segvārdu, dodoties prom, atstājiet šo lauciņu "
@@ -4202,9 +4199,9 @@ msgid ""
 "connections using this Identity when the screensaver stops or new user "
 "activity is detected."
 msgstr ""
-"Ja atzīmējāt šo lodziņu „Konversation“ automātiski atcels prombūtnes režīmu "
-"visiem savienojumiem, kas izmanto šo identitāti, kad ekrānsaudzētājs beidzas "
-"vai programma konstatē jaunu lietotāja aktivitāti."
+"Ja atzīmēsiet šo lodziņu, „Konversation“ automātiski atcels prombūtnes "
+"režīmu visiem savienojumiem, kas izmanto šo identitāti, kad ekrānsaudzētājs "
+"beidzas vai lietotne konstatē jaunu lietotāja aktivitāti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_automaticUnawayChBox)
 #: src/identitydialog.ui:440
@@ -4222,11 +4219,11 @@ msgid ""
 "command. <b>%t</b> in the return command is replaced with the length of time "
 "you were away."
 msgstr ""
-"Ja atzīmējat šo lodziņu „Konversation“ automātiski palaidīs prombūtnes "
-"komandu visās kanālu cilnēs, kas izmanto šo identitāti.  <b>%s</b> "
-"prombūtnes komandā tiks aizstāts ar prombūtnes ziņu. Atgriežoties programma "
-"palaidīs atgriešanās komandu. <b>%t</b> atgriešanās komandā tiks aizstāts ar "
-"laiku, kurā bijāt prom."
+"Ja atzīmēsiet šo lodziņu, „Konversation“ automātiski palaidīs prombūtnes "
+"komandu visās kanālu cilnēs, kas izmanto šo identitāti. <b>%s</b> prombūtnes "
+"komandā tiks aizstāts ar prombūtnes ziņu. Atgriežoties lietotne palaidīs "
+"atgriešanās komandu. <b>%t</b> atgriešanās komandā tiks aizstāts ar laiku, "
+"kurā bijāt prom."
 
 #. i18n: ectx: property (title), widget (QGroupBox, awayCommandsGroup)
 #: src/identitydialog.ui:459
@@ -4285,7 +4282,7 @@ msgid ""
 "system. If you seem to be having trouble seeing other user's messages "
 "correctly, try changing this setting."
 msgstr ""
-"Šis iestatījums ietekmē jūsu ievadīto rakstzīmju kodējumu, kad programma tās "
+"Šis iestatījums ietekmē jūsu ievadīto rakstzīmju kodējumu, kad lietotne tās "
 "nosūta serverim. Tāpat tas ietekmē, kā attēlojas ziņojumi. Kad pirmo reizi "
 "atverat „Konversation“, tas automātiski iegūst iestatījumus no "
 "operētājsistēmas. Ja jums rodas problēmas korekti redzēt citu cilvēku ziņas, "
@@ -4305,9 +4302,9 @@ msgid ""
 "your computer is not running an IDENT server, this response is sent by "
 "Konversation. No spaces are allowed."
 msgstr ""
-"Daudzi serveri, kad tiem pievienojaties, meklēt IDENT atbildi. Ja datorā "
-"nedarbojas IDENT serveris, šī būs „Konversation“ nosūtītā atbilde. Atstarpes "
-"nav atļautas."
+"Kad pievienojaties, daudzi serveri pieprasa no jūsu datora IDENT atbildi. Ja "
+"datorā nedarbojas IDENT serveris, šo atbildi nosūta „Konversation“. "
+"Atstarpes nav atļautas."
 
 #. i18n: ectx: property (text), widget (QLabel, quitLabel)
 #: src/identitydialog.ui:595
@@ -4376,10 +4373,10 @@ msgid ""
 "clicking the Edit Channel Properties button to the left of the topic.  You "
 "can also view the history of topics there.</p></qt>"
 msgstr ""
-"<qt><p>Katram IRC kanālam ir tēma. Tā ir vienkāršs ziņojumu, kuru redz visi "
-"lietotāji.</p><p>Ja esat operators vai kanāla režīms <em>„T“</em> nav "
-"iestatīts, tad varat mainīt tēmu, spiežot uz „Rediģēt kanāla iestatījumus“ "
-"pogas pa kreisi no tēmas. Tāpat te varat redzēt tēmu vēsturi.</p></qt>"
+"<qt><p>Katram IRC kanālam ir tēma. Tā ir vienkārši ziņa, ko redz visi.</"
+"p><p>Ja esat operators vai kanāla režīms <em>„T“</em> nav iestatīts, tad "
+"varat mainīt tēmu, spiežot pogu „Rediģēt kanāla iestatījumus“ pa kreisi no "
+"tēmas. Tur varat redzēt arī tēmu vēsturi.</p></qt>"
 
 #: src/irc/channel.cpp:182
 #, kde-format
@@ -4394,10 +4391,10 @@ msgid ""
 "channel mode <b>T</b>opic (button to left) will automatically be set if set "
 "this.</p></qt>"
 msgstr ""
-"<qt><p>Šim kanālam ir lietotāju limits — maksimālais lietotāju skaits, kad "
-"vienlaicīgi var tajā atrasties. Ja esat operators, jums it tiesības to "
-"iestatīt. Kanāla režīma <b>T</b>ēmas (poga pa kreisi) automātiski "
-"iestatīsies, ja to noteiksiet.</p></qt>"
+"<qt><p>Šis ir kanāla lietotāju limits — maksimālais lietotāju skaits, kas "
+"vienlaicīgi var atrasties kanālā. Ja esat operators, varat to iestatīt. Ja "
+"to iestatīsiet, automātiski tiks iestatīts kanāla režīms <b>T</b>ēma (poga "
+"pa kreisi).</p></qt>"
 
 #: src/irc/channel.cpp:230 src/viewer/statuspanel.cpp:48
 #, kde-format
@@ -4452,18 +4449,18 @@ msgstr "Segvārds"
 #: src/irc/channel.cpp:1057
 #, kde-format
 msgid "You are now known as %1."
-msgstr "Tagad jūs redz kā %1."
+msgstr "Tagad jūs pazīst kā %1."
 
 #: src/irc/channel.cpp:1062 src/irc/query.cpp:163
 #, kde-format
 msgid "%1 is now known as %2."
-msgstr "%1 tagad ir redzams kā %2."
+msgstr "%1 tagad ir pazīstams kā %2."
 
 #: src/irc/channel.cpp:1083 src/irc/channel.cpp:1111 src/viewer/ircview.cpp:836
 #, kde-format
 msgctxt "Message type"
 msgid "Join"
-msgstr "Pievienoties"
+msgstr "Pievienošanās"
 
 #: src/irc/channel.cpp:1084
 #, kde-format
@@ -4483,7 +4480,7 @@ msgstr "%1 (%2) pievienojās šim kanālam."
 #, kde-format
 msgctxt "Message type"
 msgid "Quit"
-msgstr "Iziet"
+msgstr "Iziešana"
 
 #: src/irc/channel.cpp:1138
 #, kde-format
@@ -4501,7 +4498,7 @@ msgstr "Jūs (%1) atstājāt šo serveri (%2)."
 #, kde-format
 msgctxt "Message type"
 msgid "Part"
-msgstr "Atstāt"
+msgstr "Aiziešana"
 
 #: src/irc/channel.cpp:1146
 #, kde-format
@@ -4542,7 +4539,7 @@ msgstr "%1 (%2) pameta šo kanālu (%3)."
 #: src/viewer/irccontextmenus.cpp:401
 #, kde-format
 msgid "Kick"
-msgstr "Izmest"
+msgstr "Izmešana"
 
 #: src/irc/channel.cpp:1223
 #, kde-format
@@ -4565,18 +4562,18 @@ msgstr "%2 jūs izmeta no kanāla „%1“."
 #, kde-format
 msgctxt "%1 adds the channel, %2 the kicker and %3 the reason"
 msgid "You have been kicked from channel %1 by %2 (%3)."
-msgstr "%2 jūs izmeta no kanāla „%1“ (%3)"
+msgstr "%2 jūs izmeta no kanāla „%1“ (%3)."
 
 #: src/irc/channel.cpp:1258
 #, kde-format
 msgid "You have kicked %1 from the channel."
-msgstr "Jūs izmeta %1 no kanāla."
+msgstr "Jūs izmetāt %1 no kanāla."
 
 #: src/irc/channel.cpp:1261
 #, kde-format
 msgctxt "%1 adds the kicked nick and %2 the reason"
 msgid "You have kicked %1 from the channel (%2)."
-msgstr "Jūs izmeta %1 no kanāla (%2)"
+msgstr "Jūs izmetāt %1 no kanāla (%2)."
 
 #: src/irc/channel.cpp:1268
 #, kde-format
@@ -4621,12 +4618,12 @@ msgstr "Kanāla tēma ir „%1“."
 #: src/irc/channel.cpp:1373
 #, kde-format
 msgid "You set the channel topic to \"%1\"."
-msgstr "Jūs mainīja kanāla tēmu uz „%1“."
+msgstr "Jūs mainījāt kanāla tēmu uz „%1“."
 
 #: src/irc/channel.cpp:1375
 #, kde-format
 msgid "%1 sets the channel topic to \"%2\"."
-msgstr "%1 mainīja kanāla tēmu uz „%2“"
+msgstr "%1 mainīja kanāla tēmu uz „%2“."
 
 #: src/irc/channel.cpp:1429
 #, kde-format
@@ -4646,7 +4643,7 @@ msgstr "Jūs noņēmāt klusumu lietotājam %1."
 #: src/irc/channel.cpp:1435
 #, kde-format
 msgid "%1 removes the quiet on %2."
-msgstr "%1 noņem klusumu lietotājam %2."
+msgstr "%1 noņēma klusumu lietotājam %2."
 
 #: src/irc/channel.cpp:1444
 #, kde-format
@@ -4671,22 +4668,22 @@ msgstr "%1 sniedza kanāla īpašnieka tiesības %2."
 #: src/irc/channel.cpp:1457
 #, kde-format
 msgid "You take channel owner privileges from yourself."
-msgstr "Jūs ieguvāt kanāla īpašnieka tiesības no sevis."
+msgstr "Jūs atņēmāt sev kanāla īpašnieka tiesības."
 
 #: src/irc/channel.cpp:1458
 #, kde-format
 msgid "You take channel owner privileges from %1."
-msgstr "Jūs ieguvāt kanāla īpašnieka tiesības no %1."
+msgstr "Jūs atņēmāt kanāla īpašnieka tiesības lietotājam %1."
 
 #: src/irc/channel.cpp:1462
 #, kde-format
 msgid "%1 takes channel owner privileges from you."
-msgstr "%1 pārņem kanāla īpašnieka tiesības no jums."
+msgstr "%1 atņēma jums kanāla īpašnieka tiesības."
 
 #: src/irc/channel.cpp:1463
 #, kde-format
 msgid "%1 takes channel owner privileges from %2."
-msgstr "%1 pārņem kanāla īpašnieka tiesības no %2."
+msgstr "%1 atņēma kanāla īpašnieka tiesības lietotājam %2."
 
 #: src/irc/channel.cpp:1479
 #, kde-format
@@ -4711,22 +4708,22 @@ msgstr "%1 sniedza kanāla administratora tiesības %2."
 #: src/irc/channel.cpp:1492
 #, kde-format
 msgid "You take channel admin privileges from yourself."
-msgstr "Jūs pārņemat kanāla administratora tiesības no sevis."
+msgstr "Jūs atņēmāt sev kanāla administratora tiesības."
 
 #: src/irc/channel.cpp:1493
 #, kde-format
 msgid "You take channel admin privileges from %1."
-msgstr "Jūs ieguvāt kanāla administratora tiesības no %1."
+msgstr "Jūs atņēmāt kanāla administratora tiesības lietotājam %1."
 
 #: src/irc/channel.cpp:1497
 #, kde-format
 msgid "%1 takes channel admin privileges from you."
-msgstr "%1 pārņem kanāla administratora tiesības no jums"
+msgstr "%1 atņēma jums kanāla administratora tiesības."
 
 #: src/irc/channel.cpp:1498
 #, kde-format
 msgid "%1 takes channel admin privileges from %2."
-msgstr "%1 pārņem kanāla administratora tiesības no %2."
+msgstr "%1 atņēma kanāla administratora tiesības lietotājam %2."
 
 #: src/irc/channel.cpp:1513
 #, kde-format
@@ -4751,22 +4748,22 @@ msgstr "%1 sniedz kanāla operatora tiesības %2."
 #: src/irc/channel.cpp:1526
 #, kde-format
 msgid "You take channel operator privileges from yourself."
-msgstr "Jūs pārņemat kanāla operatora tiesības no sevis"
+msgstr "Jūs atņēmāt sev kanāla operatora tiesības."
 
 #: src/irc/channel.cpp:1527
 #, kde-format
 msgid "You take channel operator privileges from %1."
-msgstr "Jūs pārņemat kanāla operatora tiesības no %1."
+msgstr "Jūs atņēmāt kanāla operatora tiesības lietotājam %1."
 
 #: src/irc/channel.cpp:1531
 #, kde-format
 msgid "%1 takes channel operator privileges from you."
-msgstr "%1 pārņem kanāla operatora tiesības no jums."
+msgstr "%1 atņēma jums kanāla operatora tiesības."
 
 #: src/irc/channel.cpp:1532
 #, kde-format
 msgid "%1 takes channel operator privileges from %2."
-msgstr "%1 pārņem kanāla operatora tiesības no %2."
+msgstr "%1 atņēma kanāla operatora tiesības lietotājam %2."
 
 #: src/irc/channel.cpp:1547
 #, kde-format
@@ -4791,22 +4788,22 @@ msgstr "%1 piešķīra kanāla pusoperatora tiesības %2."
 #: src/irc/channel.cpp:1560
 #, kde-format
 msgid "You take channel halfop privileges from yourself."
-msgstr "Jūs ieguvāt kanāla pusoperatora tiesības no sevis."
+msgstr "Jūs atņēmāt sev kanāla pusoperatora tiesības."
 
 #: src/irc/channel.cpp:1561
 #, kde-format
 msgid "You take channel halfop privileges from %1."
-msgstr "Jūs ieguvāt kanāla pusoperatora tiesības no %1."
+msgstr "Jūs atņēmāt kanāla pusoperatora tiesības lietotājam %1."
 
 #: src/irc/channel.cpp:1565
 #, kde-format
 msgid "%1 takes channel halfop privileges from you."
-msgstr "%1 saņēma kanāla pusoperatora tiesības no jums."
+msgstr "%1 atņēma jums kanāla pusoperatora tiesības."
 
 #: src/irc/channel.cpp:1566
 #, kde-format
 msgid "%1 takes channel halfop privileges from %2."
-msgstr "%1 pārņem kanāla pusoperatora tiesības no %2."
+msgstr "%1 atņēma kanāla pusoperatora tiesības lietotājam %2."
 
 #: src/irc/channel.cpp:1583
 #, kde-format
@@ -4831,22 +4828,22 @@ msgstr "%1 sniedza %2 tiesības runāt."
 #: src/irc/channel.cpp:1596
 #, kde-format
 msgid "You take the permission to talk from yourself."
-msgstr "Jūs ieguvāt tiesības runāt no sevis."
+msgstr "Jūs atņēmāt sev tiesības runāt."
 
 #: src/irc/channel.cpp:1597
 #, kde-format
 msgid "You take the permission to talk from %1."
-msgstr "Jūs ieguvāt tiesības runāt no %1."
+msgstr "Jūs atņēmāt tiesības runāt lietotājam %1."
 
 #: src/irc/channel.cpp:1601
 #, kde-format
 msgid "%1 takes the permission to talk from you."
-msgstr "%1 ieguva tiesības runāt no jums."
+msgstr "%1 atņēma jums tiesības runāt."
 
 #: src/irc/channel.cpp:1602
 #, kde-format
 msgid "%1 takes the permission to talk from %2."
-msgstr "%1 ieguva tiesības runāt no %2."
+msgstr "%1 atņēma tiesības runāt lietotājam %2."
 
 #: src/irc/channel.cpp:1614
 #, kde-format
@@ -4871,7 +4868,7 @@ msgstr "%1 noteica kanāla režīmu uz „atļaut krāsu kodus“."
 #: src/irc/channel.cpp:1627
 #, kde-format
 msgid "You set the channel mode to 'invite only'."
-msgstr "Iestatīja kanāla režīmu uz „tikai ar uzaicinājumiem“."
+msgstr "Jūs iestatījāt kanāla režīmu uz „tikai ar uzaicinājumu“."
 
 #: src/irc/channel.cpp:1628
 #, kde-format
@@ -4901,7 +4898,7 @@ msgstr "%1 iestatīja kanāla režīmu uz „moderēts“."
 #: src/irc/channel.cpp:1646
 #, kde-format
 msgid "You set the channel mode to 'unmoderated'."
-msgstr "Jūs iestatījāt kanāla režīmu uz „nemoderēts“"
+msgstr "Jūs iestatījāt kanāla režīmu uz „nemoderēts“."
 
 #: src/irc/channel.cpp:1647
 #, kde-format
@@ -4911,7 +4908,7 @@ msgstr "%1 iestatīja kanāla režīmu uz „nemoderēts“."
 #: src/irc/channel.cpp:1655
 #, kde-format
 msgid "You set the channel mode to 'no messages from outside'."
-msgstr "Jūs iestatījāt kanāla režīmu uz neatļaut ziņas no ārpuses“."
+msgstr "Jūs iestatījāt kanāla režīmu uz „neatļaut ziņas no ārpuses“."
 
 #: src/irc/channel.cpp:1656
 #, kde-format
@@ -4996,7 +4993,7 @@ msgstr "Jūs iestatījāt kanāla atslēgu uz „%1“."
 #: src/irc/channel.cpp:1716
 #, kde-format
 msgid "%1 sets the channel key to '%2'."
-msgstr "%1 iestatīja kanāla atslēgu uz „%2“"
+msgstr "%1 iestatīja kanāla atslēgu uz „%2“."
 
 #: src/irc/channel.cpp:1720
 #, kde-format
@@ -5057,7 +5054,7 @@ msgstr "%1 noņēma %2 aizliegumu."
 #: src/irc/channel.cpp:1758
 #, kde-format
 msgid "You set a ban exception on %1."
-msgstr "Jūs noteica aizlieguma izņēmumu %1."
+msgstr "Jūs noteicāt aizlieguma izņēmumu %1."
 
 #: src/irc/channel.cpp:1759
 #, kde-format
@@ -5077,7 +5074,7 @@ msgstr "%1 noņēma aizlieguma izņēmumu %2."
 #: src/irc/channel.cpp:1771
 #, kde-format
 msgid "You set invitation mask %1."
-msgstr "You iestatījāt uzaicinājuma masku %1."
+msgstr "Jūs iestatījāt uzaicinājuma masku %1."
 
 #: src/irc/channel.cpp:1772
 #, kde-format
@@ -5187,7 +5184,7 @@ msgstr "Vai vēlaties pamest %1?"
 #: src/irc/channel.cpp:2390
 #, kde-format
 msgid "Leave Channel"
-msgstr "Pamesta kanālu"
+msgstr "Pamest kanālu"
 
 #: src/irc/channel.cpp:2391
 #, kde-format
@@ -5240,7 +5237,7 @@ msgstr "Kanālu saraksts"
 #, kde-format
 msgctxt "save list"
 msgid "Save &List..."
-msgstr "&Saglabāt sarakstu..."
+msgstr "&Saglabāt sarakstu…"
 
 #: src/irc/channellistpanel.cpp:157
 #, kde-format
@@ -5273,7 +5270,7 @@ msgstr ""
 #: src/irc/channellistpanel.cpp:230 src/irc/channellistpanel.cpp:328
 #, kde-format
 msgid "Refreshing."
-msgstr "Pārlādē."
+msgstr "Atsvaidzina."
 
 #: src/irc/channellistpanel.cpp:345
 #, kde-format
@@ -5283,7 +5280,7 @@ msgstr "Kanāli: %1 (%2 parādīti)"
 #: src/irc/channellistpanel.cpp:346
 #, kde-format
 msgid " Non-unique users: %1 (%2 shown)"
-msgstr " Ne unikāli lietotāji: %1 (%2 parādīti)"
+msgstr " Neunikāli lietotāji: %1 (%2 parādīti)"
 
 #: src/irc/channellistpanel.cpp:354
 #, kde-format
@@ -5328,14 +5325,7 @@ msgstr "&Minimālais lietotāju skaits:"
 
 #. i18n: ectx: property (whatsThis), widget (QTreeView, m_channelListView)
 #: src/irc/channellistpanelui.ui:64
-#, fuzzy, kde-format
-#| msgid ""
-#| "The filtered list of channels is displayed here. Notice that if you do "
-#| "not use regular expressions, Konversation lists any channel whose name "
-#| "contains the filter string you entered. The channel name does not have to "
-#| "start with the string you entered.\\n\\nSelect a channel you want to join "
-#| "by clicking on it. Right click on the channel to get a list of all web "
-#| "addresses mentioned in the channel's topic."
+#, kde-format
 msgid ""
 "<p>The filtered list of channels is displayed here. Notice that if you do "
 "not use regular expressions, Konversation lists any channel whose name "
@@ -5344,12 +5334,12 @@ msgid ""
 "by clicking on it. Right click on the channel to get a list of all web "
 "addresses mentioned in the channel's topic.</p>"
 msgstr ""
-"Te ir parādīts filtrēts kanālu saraksts. Ievērojiet, ka, neizmantojot "
-"regulārās izteiksmes „Konversation“ uzskaita visus kanālus, kuros nosaukums "
+"<p>Te ir parādīts filtrēts kanālu saraksts. Ievērojiet: ja neizmantojat "
+"regulārās izteiksmes, „Konversation“ uzskaita visus kanālus, kuru nosaukums "
 "satur ievadīto filtra virkni. Kanāla nosaukumam nav jāsākas ar ievadīto "
-"virkni.\\n\\nAtlasiet kanālu, kuram vēlaties pievienoties, spiežot uz tā. "
+"virkni.</p><p>Atlasiet kanālu, kuram vēlaties pievienoties, spiežot uz tā. "
 "Spiediet peles labo pogu uz kanāla, lai iegūtu sarakstu ar visām tā tēmā "
-"uzskaitītajām tīmekļa adresēm."
+"minētajām tīmekļa adresēm.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_channelBox)
 #: src/irc/channellistpanelui.ui:92
@@ -5405,7 +5395,7 @@ msgid ""
 "You can limit the channel list to those channels with a maximum number of "
 "users here. Choosing \"No Limit\" disables this criterion."
 msgstr ""
-"Te varat ierobežot kanālu saraksta līdz kanāliem ar maksimālo lietotāju "
+"Te varat ierobežot kanālu sarakstu līdz kanāliem ar maksimālo lietotāju "
 "skaitu. Izvēloties „Bez limita“, šis kritērijs zaudē spēku."
 
 #: src/irc/channelnick.cpp:187
@@ -5436,7 +5426,7 @@ msgstr "Ir balss"
 #: src/irc/inputfilter.cpp:245
 #, kde-format
 msgid "Received CTCP-PING request from %1 to channel %2, sending answer."
-msgstr "Saņēma CTCP-PINK pieprasījumu no %1 uz kanālu „%2“, sūta atbildi."
+msgstr "Saņēma CTCP-PING pieprasījumu no %1 uz kanālu „%2“, sūta atbildi."
 
 #: src/irc/inputfilter.cpp:253 src/irc/inputfilter.cpp:430
 #: src/irc/inputfilter.cpp:441
@@ -5487,7 +5477,7 @@ msgstr "Saņemts nezināms CTCP-%1 pieprasījums no %2 uz kanālu „%3“."
 #: src/irc/inputfilter.cpp:463
 #, kde-format
 msgid "Received unknown CTCP-%1 request from %2."
-msgstr "Saņemt nezināmu CTCP-%1 pieprasījumu no %2."
+msgstr "Saņemts nezināms CTCP-%1 pieprasījums no %2."
 
 #: src/irc/inputfilter.cpp:489
 #, kde-format
@@ -5505,7 +5495,7 @@ msgstr[2] "sekunžu"
 #: src/irc/inputfilter.cpp:512
 #, kde-format
 msgid "Received CTCP-PING reply from %1: %2 %3."
-msgstr "Saņemts CTCP-PING pieprasījumu no %1: %2 %3."
+msgstr "Saņemta CTCP-PING atbilde no %1: %2 %3."
 
 #: src/irc/inputfilter.cpp:540
 #, kde-format
@@ -5538,7 +5528,7 @@ msgctxt ""
 "We asked the server for available capabilities and got an empty list. This "
 "isn't an error, and isn't permanent"
 msgid "No configurable server capabilities are currently available."
-msgstr ""
+msgstr "Pašlaik nav pieejamu konfigurējamu servera iespēju."
 
 #: src/irc/inputfilter.cpp:847
 #, kde-format
@@ -5563,7 +5553,7 @@ msgstr "%1 iestata režīmu: %2"
 #: src/irc/inputfilter.cpp:1172 src/irc/inputfilter.cpp:1180
 #, kde-format
 msgid "Welcome"
-msgstr "Laipni lūgti!"
+msgstr "Laipni lūdzam!"
 
 #: src/irc/inputfilter.cpp:1181
 #, kde-format
@@ -5633,7 +5623,7 @@ msgstr "Whois"
 #: src/irc/inputfilter.cpp:1394
 #, kde-format
 msgid "%1 is logged in as %2."
-msgstr "%1 ir ierakstījies kā %2."
+msgstr "%1 ir pierakstījies kā %2."
 
 #: src/irc/inputfilter.cpp:1428 src/irc/inputfilter.cpp:1445
 #, kde-format
@@ -5643,7 +5633,7 @@ msgstr "Vārdi"
 #: src/irc/inputfilter.cpp:1445
 #, kde-format
 msgid "End of NAMES list."
-msgstr "VĀRDU saraksta beigas."
+msgstr "NAMES saraksta beigas."
 
 #: src/irc/inputfilter.cpp:1458
 #, kde-format
@@ -5663,12 +5653,12 @@ msgstr "„%1“ kanāla tēma ir: „%2“"
 #: src/irc/inputfilter.cpp:1496
 #, kde-format
 msgid "The topic was set by %1 on %2."
-msgstr "„%2“ tēmu ierakstīja %1."
+msgstr "Tēmu iestatīja %1 %2."
 
 #: src/irc/inputfilter.cpp:1504
 #, kde-format
 msgid "The topic for %1 was set by %2 on %3."
-msgstr "%3 %2 noteica „%1“ tēmu"
+msgstr "Kanāla „%1“ tēmu iestatīja %2 %3."
 
 #: src/irc/inputfilter.cpp:1522
 #, kde-format
@@ -5678,7 +5668,7 @@ msgstr "%1 faktiski izmanto resursdatoru %2."
 #: src/irc/inputfilter.cpp:1535
 #, kde-format
 msgid "%1: No such nick/channel."
-msgstr "%1 nav šāda segvārda/kanāla."
+msgstr "%1: nav šāda segvārda/kanāla."
 
 #: src/irc/inputfilter.cpp:1539
 #, kde-format
@@ -5717,7 +5707,7 @@ msgstr "Kļūdains segvārds. Maina segvārdu uz %1."
 #: src/irc/inputfilter.cpp:1626
 #, kde-format
 msgid "You are not on %1."
-msgstr "Jūs neizmantojat %1."
+msgstr "Jūs neesat kanālā %1."
 
 #: src/irc/inputfilter.cpp:1637 src/irc/inputfilter.cpp:1646
 #: src/irc/inputfilter.cpp:1655 src/viewer/ircview.cpp:806
@@ -5748,7 +5738,7 @@ msgstr "Jūs šobrīd esat servera IRC operators."
 #: src/irc/inputfilter.cpp:1695
 #, kde-format
 msgid "'%1' is now your hidden host (set by services)."
-msgstr "„%1“ tagad ir jūsu slēptais resursdators (iestatīja servisi)."
+msgstr "„%1“ tagad ir jūsu slēptais resursdators (iestatīja pakalpojumi)."
 
 #: src/irc/inputfilter.cpp:1705
 #, kde-format
@@ -5758,7 +5748,7 @@ msgstr "Šobrīd lietotāji tīklā: %1"
 #: src/irc/inputfilter.cpp:1715
 #, kde-format
 msgid "Current users on %1: %2."
-msgstr "Šobrīd lietotāji „%1“: %2"
+msgstr "Pašreizējie lietotāji „%1“: %2."
 
 #: src/irc/inputfilter.cpp:1745 src/irc/nicksonline.cpp:207
 #: src/irc/server.cpp:4094 src/irc/server.cpp:4096 src/irc/server.cpp:4122
@@ -5795,7 +5785,7 @@ msgstr "DNS"
 #: src/irc/inputfilter.cpp:1805
 #, kde-format
 msgid "Resolved %1 (%2) to address: %3"
-msgstr "Atrisināja %1 (%2) kā adresi: %3"
+msgstr "%1 (%2) atrisināts uz adresi: %3"
 
 #: src/irc/inputfilter.cpp:1814
 #, kde-format
@@ -5875,7 +5865,7 @@ msgstr "%1 ir pieejams palīdzībai."
 #: src/irc/inputfilter.cpp:2095
 #, kde-format
 msgid "%1 is an IRC Operator."
-msgstr "%1 ir IRC operators"
+msgstr "%1 ir IRC operators."
 
 #: src/irc/inputfilter.cpp:2135 src/statusbar.cpp:177
 #, kde-format
@@ -5996,7 +5986,7 @@ msgstr[2] "%2 (%1 lietotāju): %3"
 #: src/irc/inputfilter.cpp:2284
 #, kde-format
 msgid "End of channel list."
-msgstr "Beigt kanālu sarakstu."
+msgstr "Kanālu saraksta beigas."
 
 #: src/irc/inputfilter.cpp:2341
 #, kde-format
@@ -6064,7 +6054,7 @@ msgstr ""
 #: src/irc/inputfilter.cpp:2491
 #, kde-format
 msgid "You are now logged in as %1."
-msgstr "Tagad esat ierakstījies kā %1."
+msgstr "Tagad esat pierakstījies kā %1."
 
 #: src/irc/inputfilter.cpp:2499
 #, kde-format
@@ -6095,7 +6085,7 @@ msgstr "Pievienoties"
 #: src/irc/invitedialog.ui:23
 #, kde-format
 msgid "..."
-msgstr "..."
+msgstr "…"
 
 #. i18n: ectx: property (text), widget (QLabel, m_textLabel)
 #: src/irc/invitedialog.ui:33
@@ -6198,17 +6188,18 @@ msgid ""
 "their current status. See the Konversation Handbook for more information.</"
 "p></qt>"
 msgstr ""
-"<qt><p>Tas uzrāda visus cilvēkus kanālā. Ir parādīts katras personas "
-"segvārds ar attēlu ar tā statusu..<br /></p><table><tr><th>%1</th><td>Šai "
-"personai ir administratora tiesības.</td></tr><tr><th>%2</th><td>Šī persona "
-"ir kanāla īpašnieks.</td></tr><tr><th>%3</th><td>Šī persona ir kanāla "
-"operators.</td></tr><tr><th>%4</th><td>Šī persona ir kanāla pusoperators.</"
-"td></tr><tr><th>%5</th><td>Šai personai ir balss, tāpēc tā var runāt arī "
-"moderētā kanālā.</td></tr><tr><th>%6</th><td>Šai personai nav nekādu īpašu "
-"tiesību.</td></tr><tr><th>%7</th><td>Šis uz vai virs norāda, ka persona "
-"šobrīd ir prom.</td></tr></table><p>Šis nozīmē administratoru, īpašnieku vai "
-"pusoperatoru atkarībā no IRC servera.</p><p>Peles kursora uz segvārda atklāj "
-"lietotāja statusu. Vairāk informācijas atradīsiet „Konversation“ "
+"<qt><p>Te redzami visi kanālā esošie cilvēki. Katrai personai ir parādīts "
+"segvārds un attēls, kas norāda tās statusu.<br /></p><table><tr><th>%1</"
+"th><td>Šai personai ir administratora tiesības.</td></tr><tr><th>%2</"
+"th><td>Šī persona ir kanāla īpašnieks.</td></tr><tr><th>%3</th><td>Šī "
+"persona ir kanāla operators.</td></tr><tr><th>%4</th><td>Šī persona ir "
+"kanāla pusoperators.</td></tr><tr><th>%5</th><td>Šai personai ir balss, "
+"tāpēc tā var runāt arī moderētā kanālā.</td></tr><tr><th>%6</th><td>Šai "
+"personai nav nekādu īpašu tiesību.</td></tr><tr><th>%7</th><td>Šis, uzklāts "
+"virs kādas no iepriekšējām ikonām, norāda, ka persona šobrīd ir prom.</td></"
+"tr></table><p>Administratora, īpašnieka un pusoperatora nozīme dažādos IRC "
+"serveros atšķiras.</p><p>Novietojot peles kursoru uz segvārda, redzams tā "
+"pašreizējais statuss. Vairāk informācijas atradīsiet „Konversation“ "
 "rokasgrāmatā.</p></qt>"
 
 #: src/irc/nicksonline.cpp:29
@@ -6219,7 +6210,7 @@ msgstr "Sekotie segvārdi tiešsaistē"
 #: src/irc/nicksonline.cpp:34
 #, kde-format
 msgid "&Add Nickname..."
-msgstr "&Pievienot segvārdu..."
+msgstr "&Pievienot segvārdu…"
 
 #: src/irc/nicksonline.cpp:35
 #, kde-format
@@ -6239,7 +6230,7 @@ msgstr "&Noņemt segvārdu"
 msgid ""
 "Click to remove a nick from the list of nicknames that appear on this screen."
 msgstr ""
-"Spiediet, lai noņemt segvārdu no segvārdu saraksta, kas ir redzams šajā "
+"Spiediet, lai noņemtu segvārdu no segvārdu saraksta, kas ir redzams šajā "
 "ekrānā."
 
 #: src/irc/nicksonline.cpp:39 src/viewer/irccontextmenus.cpp:430
@@ -6278,12 +6269,12 @@ msgid ""
 "the network.</p><p>Right-click with the mouse on a nickname to perform "
 "additional functions.</p>"
 msgstr ""
-"<p>Šie ir segvārdi jūsu segvārdu sekošanas sarakstā, kas ir uzskaitīti "
-"serveru tīklā, pie kā viņi ir pievienojušies.</p><p><b>Papildinformācijas</"
-"b> kolonna parāda zināmo informāciju par katru segvārdu.</p><p>Kanāli, pie "
-"kuriem segvārds ir pieslēdzies, ir redzami zem katra segvārda.</"
-"p><p>Segvārdi, kas ir redzami zem <b>Nesaiste</b> nav savienoti ar nevienu "
-"no serveriem tīklā.</p><p>Spiediet labo peles pogu uz segvārda, lai veiktu "
+"<p>Šie ir visi segvārdi jūsu segvārdu sekošanas sarakstā, sakārtoti pēc "
+"serveru tīkla, ar kuru tie ir savienoti.</p><p>Kolonna <b>Papildu "
+"informācija</b> parāda zināmo informāciju par katru segvārdu.</p><p>Kanāli, "
+"kuriem segvārds ir pievienojies, ir redzami zem katra segvārda.</"
+"p><p>Segvārdi, kas ir redzami zem <b>Bezsaistē</b>, nav savienoti ne ar "
+"vienu tīkla serveri.</p><p>Spiediet labo peles pogu uz segvārda, lai veiktu "
 "papildu darbības.</p>"
 
 #: src/irc/nicksonline.cpp:217
@@ -6329,7 +6320,7 @@ msgid ""
 "replaced by a '?'."
 msgstr ""
 "Jūsu sūtītā ziņa satur rakstzīmes, kas neeksistē pašreizējā kodējumā. Ja "
-"izvēlaties tik un tā turpināt, šīs rakstzīmes tiks aizvietotas ar „?“."
+"izvēlaties tik un tā turpināt, šīs rakstzīmes tiks aizstātas ar „?“."
 
 #: src/irc/outputfilter.cpp:218
 #, kde-format
@@ -6344,12 +6335,12 @@ msgstr "Neapstrādāts"
 #: src/irc/outputfilter.cpp:380
 #, kde-format
 msgid "Usage: %1JOIN <channel> [password]"
-msgstr "Lietojums: %1JOIN <kanāls> [parole]"
+msgstr "Lietošana: %1JOIN <kanāls> [parole]"
 
 #: src/irc/outputfilter.cpp:420
 #, kde-format
 msgid "Usage: %1KICK <nick> [reason]"
-msgstr "Lietojums: %1KICK <segvārds> [iemesls]"
+msgstr "Lietošana: %1KICK <segvārds> [iemesls]"
 
 #: src/irc/outputfilter.cpp:434
 #, kde-format
@@ -6362,7 +6353,7 @@ msgid ""
 "%1PART and %1LEAVE without parameters only work from within a channel or a "
 "query."
 msgstr ""
-"%1PART un %1LEAVE bez argumentiem darbojas tikai kanālā vai personīgā ziņā"
+"%1PART un %1LEAVE bez argumentiem darbojas tikai kanālā vai personīgā ziņā."
 
 #: src/irc/outputfilter.cpp:479
 #, kde-format
@@ -6394,13 +6385,13 @@ msgid ""
 "Usage: %1close [window] closes the named channel or query tab, or the "
 "current tab if none specified."
 msgstr ""
-"Lietojums: %1close [logs] aizver nosaukto kanālu vai personīgās ziņas cilni "
+"Lietošana: %1close [logs] aizver nosaukto kanālu vai personīgās ziņas cilni "
 "vai pašreizējo cilni, ja neviena nav norādīta."
 
 #: src/irc/outputfilter.cpp:655
 #, kde-format
 msgid "Usage: %1NOTICE <recipient> <message>"
-msgstr "Lietojums: %1NOTICE <saņēmējs> <ziņa>"
+msgstr "Lietošana: %1NOTICE <saņēmējs> <ziņa>"
 
 #: src/irc/outputfilter.cpp:662
 #, kde-format
@@ -6438,17 +6429,17 @@ msgstr "Nosūta CTCP-%1 pieprasījumu uz %2."
 #: src/irc/outputfilter.cpp:852
 #, kde-format
 msgid "Usage: %1AME [-LOCAL] text"
-msgstr "Lietojums: %1AME [-LOCAL] teksts"
+msgstr "Lietošana: %1AME [-LOCAL] teksts"
 
 #: src/irc/outputfilter.cpp:865
 #, kde-format
 msgid "Usage: %1AMSG [-LOCAL] text"
-msgstr "Lietojums: %1AMSG [-LOCAL] teksts"
+msgstr "Lietošana: %1AMSG [-LOCAL] teksts"
 
 #: src/irc/outputfilter.cpp:878
 #, kde-format
 msgid "Usage: %1OMSG text"
-msgstr "Lietojums: %1OMSG teksts"
+msgstr "Lietošana: %1OMSG teksts"
 
 #: src/irc/outputfilter.cpp:896
 #, kde-format
@@ -6458,17 +6449,17 @@ msgstr "Sūta paziņojumu „%1“ uz %2."
 #: src/irc/outputfilter.cpp:899
 #, kde-format
 msgid "Usage: %1ONOTICE text"
-msgstr "Lietojums: %1ONOTICE teksts"
+msgstr "Lietošana: %1ONOTICE teksts"
 
 #: src/irc/outputfilter.cpp:909
 #, kde-format
 msgid "Usage: %1QUOTE command list"
-msgstr "Lietojums: %1QUOTE komandu saraksts"
+msgstr "Lietošana: %1QUOTE komandu saraksts"
 
 #: src/irc/outputfilter.cpp:921
 #, kde-format
 msgid "Usage: %1SAY text"
-msgstr "Lietojums: %1SAY teksts"
+msgstr "Lietošana: %1SAY teksts"
 
 #: src/irc/outputfilter.cpp:977
 #, kde-format
@@ -6478,22 +6469,22 @@ msgstr "Datne „%1“ neeksistē."
 #: src/irc/outputfilter.cpp:981
 #, kde-format
 msgid "Usage: %1DCC [SEND [nickname [filename]]]"
-msgstr "Lietojums: %1DCC [SEND [segvārds [datne]]]"
+msgstr "Lietošana: %1DCC [SEND [segvārds [datne]]]"
 
 #: src/irc/outputfilter.cpp:999
 #, kde-format
 msgid "Usage: %1DCC [GET [nickname [filename]]]"
-msgstr "Lietojums: %1DCC [GET [segvārds [datne]]]"
+msgstr "Lietošana: %1DCC [GET [segvārds [datne]]]"
 
 #: src/irc/outputfilter.cpp:1015
 #, kde-format
 msgid "Usage: %1DCC [CHAT [nickname]]"
-msgstr "Lietojums: %1DCC [CHAT [segvārds]]"
+msgstr "Lietošana: %1DCC [CHAT [segvārds]]"
 
 #: src/irc/outputfilter.cpp:1031
 #, kde-format
 msgid "Usage: %1DCC [WHITEBOARD [nickname]]"
-msgstr "Lietojums: %1DCC [WHITEBOARD [segvārds]]"
+msgstr "Lietošana: %1DCC [WHITEBOARD [segvārds]]"
 
 #: src/irc/outputfilter.cpp:1036
 #, kde-format
@@ -6507,7 +6498,7 @@ msgstr ""
 #: src/irc/outputfilter.cpp:1186
 #, kde-format
 msgid "Usage: %1INVITE <nick> [channel]"
-msgstr "Lietojums: %1INVITE <segvārds> [kanāls]"
+msgstr "Lietošana: %1INVITE <segvārds> [kanāls]"
 
 #: src/irc/outputfilter.cpp:1197
 #, kde-format
@@ -6522,7 +6513,7 @@ msgstr "„%1“ nav kanāls."
 #: src/irc/outputfilter.cpp:1218
 #, kde-format
 msgid "Usage: %1EXEC [-SHOWPATH] <script> [parameter list]"
-msgstr "Lietojums: %1EXEC [-SHOWPATH] <skripts> [parametru saraksts]"
+msgstr "Lietošana: %1EXEC [-SHOWPATH] <skripts> [parametru saraksts]"
 
 #: src/irc/outputfilter.cpp:1227
 #, kde-format
@@ -6538,7 +6529,7 @@ msgstr "Skripta nosaukums nedrīkst saturēt „../“."
 #: src/irc/outputfilter.cpp:1249
 #, kde-format
 msgid "Usage: %1RAW [OPEN | CLOSE]"
-msgstr "Lietojums: %1RAW [OPEN | CLOSE]"
+msgstr "Lietošana: %1RAW [OPEN | CLOSE]"
 
 #: src/irc/outputfilter.cpp:1289
 #, kde-format
@@ -6580,7 +6571,7 @@ msgstr "Pašreizējais paziņošanas saraksts: %1."
 #, kde-format
 msgctxt "Message type"
 msgid "Notify"
-msgstr "Paziņot"
+msgstr "Paziņojums"
 
 #: src/irc/outputfilter.cpp:1331
 #, kde-format
@@ -6608,7 +6599,7 @@ msgid ""
 "Usage: %1BAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [channel] <nickname "
 "| mask>"
 msgstr ""
-"Lietojums: %1BAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [kanāls] "
+"Lietošana: %1BAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [kanāls] "
 "<segvārds | maska>"
 
 #: src/irc/outputfilter.cpp:1437
@@ -6617,7 +6608,7 @@ msgid ""
 "Usage: %1KICKBAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [channel] "
 "<nickname | mask> [reason]"
 msgstr ""
-"Lietojums: %1KICKBAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [kanāls] "
+"Lietošana: %1KICKBAN [-HOST | -DOMAIN | -USERHOST | -USERDOMAIN] [kanāls] "
 "<segvārds | maska> [iemesls]"
 
 #: src/irc/outputfilter.cpp:1479
@@ -6628,7 +6619,7 @@ msgstr "%1UNBAN bez kanāla nosaukuma darbojas tikai kanāla iekšienē."
 #: src/irc/outputfilter.cpp:1493
 #, kde-format
 msgid "Usage: %1UNBAN [channel] pattern"
-msgstr "Lietojums: %1UNBAN [kanāls] šablons"
+msgstr "Lietošana: %1UNBAN [kanāls] šablons"
 
 #: src/irc/outputfilter.cpp:1539
 #, kde-format
@@ -6646,17 +6637,17 @@ msgstr "Ignorēt"
 #, kde-format
 msgid "Usage: %1IGNORE [ -ALL ] <user 1> <user 2> ... <user n>"
 msgstr ""
-"Lietojums: %1IGNORE [ -ALL ] <lietotājs 1> <lietotājs 2> ... <lietotājs n>"
+"Lietošana: %1IGNORE [ -ALL ] <lietotājs 1> <lietotājs 2> … <lietotājs n>"
 
 #: src/irc/outputfilter.cpp:1560
 #, kde-format
 msgid "Usage: %1UNIGNORE <user 1> <user 2> ... <user n>"
-msgstr "Lietojums: %1UNIGNORE <lietotājs 1> <lietotājs 2> ... <lietotājs n>"
+msgstr "Lietošana: %1UNIGNORE <lietotājs 1> <lietotājs 2> … <lietotājs n>"
 
 #: src/irc/outputfilter.cpp:1608
 #, kde-format
 msgid "Removed %1 from your ignore list."
-msgstr "Noņēma %1 no ignorēšanas saraksta."
+msgstr "%1 noņemts no ignorēšanas saraksta."
 
 #: src/irc/outputfilter.cpp:1615
 #, kde-format
@@ -6693,14 +6684,14 @@ msgid ""
 "Default Encryption Type, with the default for that setting being Electronic "
 "Codebook (ECB)."
 msgstr ""
-"Lietojums: %1setkey <segvŗads|kanāls> <atslēga> iestata šifrēšanas atslēgu "
-"segvārdam vai kanālam. %1setkey <atslēga>, atrodoties kanālā vai personīgas "
-"tērzēšanas logā, iestata tam atslēgu. Atslēgas laikus atzīst „cbc:“ un "
-"„ecb:“ prefiksus, lai iestatītu darbības bloka šifra veidu uz vai nu Šifra "
-"bloku ķēdēšanu vai Elektronisku kodu grāmatu. Noklusējuma režīms, ja nav "
-"norādīts prefikss, var tikt mainīts konfigurācijas lodziņā, ejot Uzvedība –> "
-"Savienojums –> Šifrēšana –> Noklusējuma šifrēšanas tips, kur tā noklusējums "
-"ir Elektroniskā kodu grāmata (ECB)."
+"Lietošana: %1setkey <segvārds|kanāls> <atslēga> iestata šifrēšanas atslēgu "
+"segvārdam vai kanālam. %1setkey <atslēga>, atrodoties kanāla vai personīgās "
+"ziņas cilnē, iestata tai atslēgu. Atslēgas lauks atpazīst prefiksus „cbc:“ "
+"un „ecb:“, lai iestatītu bloku šifra darbības režīmu uz bloku šifra "
+"saķēdēšanu vai elektronisko kodu grāmatu. Noklusējuma režīmu, ja prefikss "
+"nav norādīts, var mainīt konfigurācijas dialoglodziņā: Uzvedība -> "
+"Savienojums -> Šifrēšana -> Noklusējuma šifrēšanas tips; šī iestatījuma "
+"noklusējums ir elektroniskā kodu grāmata (ECB)."
 
 #: src/irc/outputfilter.cpp:1692
 #, kde-format
@@ -6720,22 +6711,22 @@ msgid ""
 "distributor about a Konversation package with QCA support, or rebuild "
 "Konversation with QCA present."
 msgstr ""
-"Šifrēšanas atslēgas iestatīšanai ir nepieciešams, lai „Konversation“ būtu "
-"atbalsts QT kriptogrāfiskās arhitektūras (QCA) bibliotēkai. Sazinieties ar "
-"savu programmatūras izplatītāju par „Konversation“ pakotni ar QCA atbalstu "
-"vai pārbūvējiet „Konversation“ ar QCA."
+"Šifrēšanas atslēgas iestatīšanai „Konversation“ jābūt kompilētam ar „Qt“ "
+"kriptogrāfijas arhitektūras (QCA) bibliotēkas atbalstu. Sazinieties ar savu "
+"programmatūras izplatītāju par „Konversation“ pakotni ar QCA atbalstu vai "
+"pārkompilējiet „Konversation“ ar QCA."
 
 #: src/irc/outputfilter.cpp:1719
 #, kde-format
 msgid ""
 "Usage: %1keyx <nick|channel> triggers DH1080 key exchange with the target."
 msgstr ""
-"Lietojums: %1keyx <segvārds|kanāls> izraisa DH1080 atslēgas maiņu ar mērķi."
+"Lietošana: %1keyx <segvārds|kanāls> uzsāk DH1080 atslēgu apmaiņu ar mērķi."
 
 #: src/irc/outputfilter.cpp:1722
 #, kde-format
 msgid "Unable to request a key exchange from %1."
-msgstr "Neizdodas pieprasīt atslēgas maiņu no %1."
+msgstr "Neizdodas pieprasīt atslēgu apmaiņu no %1."
 
 #: src/irc/outputfilter.cpp:1726
 #, kde-format
@@ -6748,7 +6739,7 @@ msgid ""
 "Usage: %1delkey <nick> or <channel> deletes the encryption key for nick or "
 "channel"
 msgstr ""
-"Lietojums: %1delkey <segvārds> vai <kanāls> dzēš segvārda vai kanāla "
+"Lietošana: %1delkey <segvārds> vai <kanāls> dzēš segvārda vai kanāla "
 "šifrēšanas atslēgu"
 
 #: src/irc/outputfilter.cpp:1757
@@ -6759,7 +6750,7 @@ msgstr "%1 atslēga ir dzēsta."
 #: src/irc/outputfilter.cpp:1760 src/irc/outputfilter.cpp:1780
 #, kde-format
 msgid "No key has been set for %1."
-msgstr "%1 nav sagatavota atslēga."
+msgstr "%1 nav iestatīta atslēga."
 
 #: src/irc/outputfilter.cpp:1777
 #, kde-format
@@ -6774,17 +6765,17 @@ msgstr "Blowfish"
 #: src/irc/outputfilter.cpp:1790
 #, kde-format
 msgid "Usage: %1KILL <nick> [comment]"
-msgstr "Lietojums: %1KILL <segvārds> [komentārs]"
+msgstr "Lietošana: %1KILL <segvārds> [komentārs]"
 
 #: src/irc/outputfilter.cpp:1804
 #, kde-format
 msgid "Usage: %1DNS <nick>"
-msgstr "Lietojums: %1DNS <segvārds>"
+msgstr "Lietošana: %1DNS <segvārds>"
 
 #: src/irc/outputfilter.cpp:1834
 #, kde-format
 msgid "Usage: %1queuetuner [on | off]"
-msgstr "Lietojums: %1queuetuner [iesl. | izsl.]"
+msgstr "Lietošana: %1queuetuner [on | off]"
 
 #: src/irc/outputfilter.cpp:1895
 #, kde-format
@@ -6814,10 +6805,10 @@ msgid ""
 "<i>Konversation Handbook</i> for an explanation of what the hostmask is.</"
 "p></qt>"
 msgstr ""
-"<qt><p>Atsevišķa persona, ar kuru runājat privātā saziņā, informācija ir "
-"redzama šajā joslā. Tajā ir parādīts pilns vārds un resursdatora maska.</"
-"p><p>Skatiet <i>„Konversation“ rokasgrāmatu</i>, lai iegūtu skaidrojumu, kas "
-"ir resursdatora maska.</p></qt>"
+"<qt><p>Šajā joslā ir redzama informācija par personu, ar kuru sarakstāties "
+"šajā personīgajā ziņā: pilns vārds un resursdatora maska.</p><p>Skaidrojumu, "
+"kas ir resursdatora maska, skatiet <i>„Konversation“ rokasgrāmatā</i>.</p></"
+"qt>"
 
 #: src/irc/query.cpp:410
 #, kde-format
@@ -6833,7 +6824,7 @@ msgstr "Aizvērt privāto saziņu"
 #, kde-format
 msgctxt "%1 = nick, %2 = hostmask"
 msgid "%1 (%2) has left this server."
-msgstr "%1 (%2)ir pametis serveri."
+msgstr "%1 (%2) ir pametis serveri."
 
 #: src/irc/query.cpp:461
 #, kde-format
@@ -6845,7 +6836,7 @@ msgstr "%1 (%2) ir pametis serveri (%3)."
 #, kde-format
 msgctxt "The command mentioned is executed in a shell prior to connecting."
 msgid "Running pre-connect shell command..."
-msgstr "Palaiž pirmssavienošanās čaulas komandu..."
+msgstr "Palaiž pirmssavienošanās čaulas komandu…"
 
 #: src/irc/server.cpp:413
 #, kde-format
@@ -6861,22 +6852,22 @@ msgstr "Radās problēma, izpildot šo komandu: "
 #: src/irc/server.cpp:417 src/irc/server.cpp:429
 #, kde-format
 msgid "Warning"
-msgstr "Uzmanību"
+msgstr "Brīdinājums"
 
 #: src/irc/server.cpp:476
 #, kde-format
 msgid "Looking for server %1 (port %2)..."
-msgstr "Meklē serveri „%1“ (ports %2)..."
+msgstr "Meklē serveri „%1“ (ports %2)…"
 
 #: src/irc/server.cpp:693
 #, kde-format
 msgid "Server found, connecting..."
-msgstr "Serveris ir atrasts, savienojas..."
+msgstr "Serveris ir atrasts, savienojas…"
 
 #: src/irc/server.cpp:728
 #, kde-format
 msgid "Negotiating capabilities with server..."
-msgstr "Vienojas par iespējām ar serveri..."
+msgstr "Vienojas par iespējām ar serveri…"
 
 #: src/irc/server.cpp:771
 #, kde-format
@@ -6895,18 +6886,18 @@ msgstr "Pieprasa funkciju atbalstu: %1"
 #: src/irc/server.cpp:809
 #, kde-format
 msgid "Closing capabilities negotiation."
-msgstr "Aizver spēju komunikāciju."
+msgstr "Aizver spēju saskaņošanu."
 
 #: src/irc/server.cpp:817
 #, kde-format
 msgid "Capabilities negotiation failed: Appears not supported by server."
-msgstr "Spēju komunikācija neizdevās: izskatās, ka serveris to neatbalsta."
+msgstr "Spēju saskaņošana neizdevās: izskatās, ka serveris to neatbalsta."
 
 #: src/irc/server.cpp:827
 #, kde-format
 msgid ""
 "SASL capability acknowledged by server, attempting SASL %1 authentication..."
-msgstr "SASL spēju serveris atzīst, mēģina SASL %1 autentifikāciju..."
+msgstr "Serveris apstiprināja SASL spēju, mēģina SASL %1 autentifikāciju…"
 
 #: src/irc/server.cpp:840
 #, kde-format
@@ -6925,7 +6916,7 @@ msgid ""
 "SSL error. Will automatically reconnect if error is ignored."
 msgstr ""
 "Savienojums ar serveri %1 (ports %2) ir zudis, gaidot lietotāja atbildi uz "
-"SSL kļūdu. Ja kļūdu ignorē, programma automātiski savienosies no jauna."
+"SSL kļūdu. Ja kļūdu ignorē, lietotne automātiski savienosies no jauna."
 
 #: src/irc/server.cpp:961
 #, kde-format
@@ -6943,7 +6934,7 @@ msgstr ""
 #: src/irc/server.cpp:1014
 #, kde-format
 msgid "SSL Connection Warning"
-msgstr "SSl savienojuma brīdinājums"
+msgstr "SSL savienojuma brīdinājums"
 
 #: src/irc/server.cpp:1043
 #, kde-format
@@ -6959,7 +6950,7 @@ msgstr ""
 #: src/irc/server.cpp:1151
 #, kde-format
 msgid "Delayed connect aborted."
-msgstr "Kavētais savienojums ir noraidīts."
+msgstr "Aizkavētā savienošanās ir atcelta."
 
 #: src/irc/server.cpp:1181
 #, kde-format
@@ -6973,8 +6964,8 @@ msgid ""
 "\"%2\".\n"
 "Please enter a new one or press Cancel to disconnect:"
 msgstr ""
-"Savienojums „%2“ nepieņēma nevienu identitāti segvārdam „%1“.\n"
-"Ierakstiet jaunu vai spiediet Cancel, lai atvienotos:"
+"Savienojums „%2“ nepieņēma nevienu no identitātes „%1“ segvārdiem.\n"
+"Ierakstiet jaunu vai spiediet „Atcelt“, lai atvienotos:"
 
 #: src/irc/server.cpp:1340
 #, kde-format
@@ -6995,7 +6986,7 @@ msgstr "Saņēma nederīgu DCC SEND pieprasījumu no %1."
 #: src/irc/server.cpp:2384
 #, kde-format
 msgid "%1 offers to send you \"%2\" (%3)..."
-msgstr "%1 piedāvā jums nosūtīt „%2“ (%3)..."
+msgstr "%1 piedāvā jums nosūtīt „%2“ (%3)…"
 
 #: src/irc/server.cpp:2387 src/irc/server.cpp:2517 src/irc/server.cpp:2529
 #: src/irc/server.cpp:2678 src/irc/server.cpp:2734 src/irc/server.cpp:2843
@@ -7012,18 +7003,18 @@ msgstr "Saņēma nederīgu DCC CHAT pieprasījumu no %1."
 #: src/irc/server.cpp:2514
 #, kde-format
 msgid "Asking %1 to accept upload of \"%2\" (%3)..."
-msgstr "Lūdz %1 pieņemt „%2“ (%3) augšupielādi..."
+msgstr "Lūdz %1 pieņemt „%2“ (%3) augšupielādi…"
 
 #: src/irc/server.cpp:2526
 #, kde-format
 msgid "Asking %1 to accept passive upload of \"%2\" (%3)..."
-msgstr "Lūdz %1 pieņemt pasīvu „%2“ (%3) augšupielādi..."
+msgstr "Lūdz %1 pieņemt pasīvu „%2“ (%3) augšupielādi…"
 
 #: src/irc/server.cpp:2538
 #, kde-format
 msgctxt "%1=name, %2=dcc extension, chat or wboard for example"
 msgid "Asking %1 to accept %2..."
-msgstr "Lūdz %1 pieņemt %2..."
+msgstr "Lūdz %1 pieņemt %2…"
 
 #: src/irc/server.cpp:2597
 #, kde-format
@@ -7036,8 +7027,7 @@ msgstr "Saņēma nederīgu pasīvas DCC tērzēšanas piekrišanas ziņojumu no 
 msgctxt "%1 = file name, %2 = nickname"
 msgid ""
 "Received invalid passive DCC send acceptance message for \"%1\" from %2."
-msgstr ""
-"Saņēma nederīgu „%1“ pasīvas DCC tērzēšanas piekrišanas ziņojumu no %2."
+msgstr "Saņēma nederīgu „%1“ pasīvas DCC sūtīšanas piekrišanas ziņojumu no %2."
 
 #: src/irc/server.cpp:2674
 #, kde-format
@@ -7045,13 +7035,13 @@ msgctxt ""
 "%1 = file name, %2 = nickname of sender, %3 = percentage of file size, %4 = "
 "file size"
 msgid "Resuming download of \"%1\" from %2 starting at %3% of %4..."
-msgstr "Turpina „%1“ lejupielādi no %2, kas sākas pie %3% no %4..."
+msgstr "Turpina „%1“ lejupielādi no %2, kas sākas pie %3% no %4…"
 
 #: src/irc/server.cpp:2684
 #, kde-format
 msgctxt "%1 = file name, %2 = nickname"
 msgid "Received invalid resume acceptance message for \"%1\" from %2."
-msgstr "Saņemts nederīga turpināšanas pieņemšanas ziņa par „%1“ no %2."
+msgstr "Saņemta nederīga „%1“ turpināšanas piekrišanas ziņa no %2."
 
 #: src/irc/server.cpp:2730
 #, kde-format
@@ -7059,7 +7049,7 @@ msgctxt ""
 "%1 = file name, %2 = nickname of recipient, %3 = percentage of file size, %4 "
 "= file size"
 msgid "Resuming upload of \"%1\" to %2 starting at %3% of %4..."
-msgstr "Turpina „%1 “ augšupielādi %2, kas sākas pie %3% no %4..."
+msgstr "Turpina „%1“ augšupielādi lietotājam %2, sākot no %3% no %4…"
 
 #: src/irc/server.cpp:2752
 #, kde-format
@@ -7107,13 +7097,13 @@ msgstr "Neizdevās „%1“ augšupielāde uz %2. Iemesls: %3."
 #, kde-format
 msgctxt "%1 = file name, %2 nickname of recipient"
 msgid "Sending \"%1\" to %2..."
-msgstr "Sūta „%1“ uz %2..."
+msgstr "Sūta „%1“ uz %2…"
 
 #: src/irc/server.cpp:2841
 #, kde-format
 msgctxt "%1 = file name, %2 = file size, %3 = nickname of sender"
 msgid "Downloading \"%1\" (%2) from %3..."
-msgstr "Lejupielādē „%1“ (%2) no %3..."
+msgstr "Lejupielādē „%1“ (%2) no %3…"
 
 #: src/irc/server.cpp:3170 src/notificationhandler.cpp:348
 #, kde-format
@@ -7123,7 +7113,7 @@ msgstr "%1 ir tiešsaistē (%2)."
 #: src/irc/server.cpp:3184 src/notificationhandler.cpp:363
 #, kde-format
 msgid "%1 went offline (%2)."
-msgstr "%1 ir nesaistē (%2)."
+msgstr "%1 pārgāja bezsaistē (%2)."
 
 #: src/irc/server.cpp:3847
 #, kde-format
@@ -7138,7 +7128,7 @@ msgstr "Kļūda: neizdevās izpildīt skriptu „%1“. Pārbaudiet datņu atļa
 #: src/irc/server.cpp:4063
 #, kde-format
 msgid "Gone away for now"
-msgstr "Šobrīd ir prom"
+msgstr "Pagaidām esmu prom"
 
 #: src/irc/server.cpp:4094
 #, kde-format
@@ -7158,7 +7148,7 @@ msgstr "Jūs vairs neparādāties kā prombūtnē."
 #: src/irc/server.cpp:4132
 #, kde-format
 msgid "You are not marked as being away."
-msgstr "Jūs vairs neparādāties kā prombūtnē."
+msgstr "Jūs neesat atzīmēts kā prombūtnē."
 
 #: src/irc/server.cpp:4278
 #, kde-format
@@ -7173,7 +7163,7 @@ msgstr "Neizdevās veikt atslēgu apmaiņu ar %1."
 #: src/irc/server.cpp:4314
 #, kde-format
 msgid "Failed to parse the DH1080_INIT of %1. Key exchange failed."
-msgstr "Neizdevās parsēt %1 DH1080_INIT. Atslēgu apmaiņā neizdevās."
+msgstr "Neizdevās parsēt %1 DH1080_INIT. Atslēgu apmaiņa neizdevās."
 
 #: src/irc/server.cpp:4320
 #, kde-format
@@ -7181,8 +7171,8 @@ msgid ""
 "Your key is set and your messages will now be encrypted, sending "
 "DH1080_FINISH to %1."
 msgstr ""
-"Jūsu atslēga ir iestatīta ,bet ziņas netiks šifrētas, nosūta DH1080_FINISH "
-"uz %1."
+"Jūsu atslēga ir iestatīta, un turpmāk jūsu ziņas tiks šifrētas; nosūta "
+"DH1080_FINISH uz %1."
 
 #: src/irc/server.cpp:4337
 #, kde-format
@@ -7195,8 +7185,8 @@ msgid ""
 "Successfully parsed DH1080_FINISH sent by %1. Your key is set and your "
 "messages will now be encrypted."
 msgstr ""
-"Veiksmīgi parsēja %1 nosūtīto DH1080_FINISH. Jūsu atslēga ir sagatavota un "
-"ziņas būs šifrētas."
+"Veiksmīgi parsēja %1 nosūtīto DH1080_FINISH. Jūsu atslēga ir iestatīta, un "
+"turpmāk ziņas tiks šifrētas."
 
 #: src/irc/server.cpp:4353
 #, kde-format
@@ -7214,7 +7204,7 @@ msgstr "&Serveris:"
 #, kde-format
 msgid ""
 "The name or IP number of the server. irchelp.org maintains a list of servers."
-msgstr "Servera nosaukums un IP skaitlis. Serveru sarakstu uztur irchelp.org."
+msgstr "Servera nosaukums vai IP adrese. Serveru sarakstu uztur irchelp.org."
 
 #. i18n: ectx: property (text), widget (QLabel, portLbl)
 #: src/irc/serverdialogui.ui:46 src/quickconnectdialog.cpp:52
@@ -7241,10 +7231,10 @@ msgid ""
 "support SSL protocol for this to work. In most cases, if the server does not "
 "support SSL, the connection will fail."
 msgstr ""
-"Pārbaudiet, vai saziņai ar serveri vēlaties izmantot SSL datu pārraides "
-"protokolu. Tas aizsargā komunikāciju privātumu starp jūsu datoru un IRC "
-"serveri. Lai tas darbotos, serverim ir jāatbalsta SSL protokols. Parasti, ja "
-"serveris neatbalsta SSL, savienojums neizdosies."
+"Atzīmējiet, ja saziņai ar serveri vēlaties izmantot SSL protokolu. Tas "
+"aizsargā saziņas privātumu starp jūsu datoru un IRC serveri. Lai tas "
+"darbotos, serverim ir jāatbalsta SSL protokols. Parasti, ja serveris "
+"neatbalsta SSL, savienojums neizdosies."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_sslChBox)
 #: src/irc/serverdialogui.ui:98
@@ -7260,7 +7250,7 @@ msgid ""
 "this server."
 msgstr ""
 "Atzīmējiet, ja vēlaties izmantot globālo starpniekservera konfigurāciju "
-"saziņa ar šo serveri."
+"saziņai ar šo serveri."
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_proxyChBox)
 #: src/irc/serverdialogui.ui:108
@@ -7311,7 +7301,7 @@ msgstr "Nepieciešama servera adrese."
 #: src/irc/servergroupdialog.cpp:554
 #, kde-format
 msgid "The channel name is required."
-msgstr "Nepieciešamas kanāla nosaukums"
+msgstr "Nepieciešams kanāla nosaukums."
 
 #. i18n: ectx: property (text), widget (QLabel, m_networkLabel)
 #: src/irc/servergroupdialogui.ui:20
@@ -7343,7 +7333,7 @@ msgstr ""
 #: src/viewer/ircinput.cpp:486
 #, kde-format
 msgid "&Edit..."
-msgstr "&Rediģēt..."
+msgstr "&Rediģēt…"
 
 #. i18n: ectx: property (text), widget (QLabel, m_commandsLabel)
 #: src/irc/servergroupdialogui.ui:78
@@ -7364,9 +7354,10 @@ msgid ""
 msgstr ""
 "<qt>Nav obligāta. Šī komanda tiks nosūtīta serverim pēc savienošanās. "
 "Piemērs: <b>/msg NickServ IDENTIFY <i>konvirocks</i></b>. Šis piemērs ir "
-"„Libera“ tīklam, kas pieprasa reģistrēt segvārdu ar paroli un savienojoties "
-"ierakstīties. <i>konvirocks</i> ir parole dotās identitātes segvārdam. Varat "
-"ierakstīt vairāk par vienu komandu, tās atdalot ar semikoliem.</qt>"
+"„Libera“ tīklam, kurā lietotājiem jāreģistrē segvārds ar paroli un, "
+"savienojoties, jāpierakstās. <i>konvirocks</i> ir parole identitātē "
+"norādītajam segvārdam. Varat ierakstīt vairākas komandas, tās atdalot ar "
+"semikoliem.</qt>"
 
 #. i18n: ectx: property (whatsThis), widget (KLineEdit, m_nameEdit)
 #: src/irc/servergroupdialogui.ui:101
@@ -7375,8 +7366,8 @@ msgid ""
 "Enter the name of the Network here. You may create as many entries in the "
 "Server List screen with the same Network as you like."
 msgstr ""
-"Ievadiet tīkla nosaukumu. Varat izveidot tik identitāšu serveru saraksta "
-"ekrānā vienam tīklam, cik vēlaties."
+"Ievadiet tīkla nosaukumu. Serveru saraksta ekrānā varat izveidot tik daudz "
+"ierakstu ar vienu un to pašu tīklu, cik vēlaties."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/irc/servergroupdialogui.ui:108
@@ -7404,7 +7395,7 @@ msgstr ""
 #: src/irc/servergroupdialogui.ui:131
 #, kde-format
 msgid "Co&nnect on application start up"
-msgstr "Sa&vienoties, ieslēdzot programmu"
+msgstr "Sa&vienoties, ieslēdzot lietotni"
 
 #. i18n: ectx: property (whatsThis), widget (QListWidget, m_serverLBox)
 #: src/irc/servergroupdialogui.ui:144
@@ -7416,22 +7407,22 @@ msgid ""
 "attempt the third, and so on. At least one server must be specified. Click a "
 "server to highlight it."
 msgstr ""
-"Šis ir IRC serveru tīkls. Savienojoties ar šo tīklu „Konversation“ mēģinās "
-"vispirms savienoties ar sarakstā pirmo serveri. Ja tas neizdosies, tad "
-"mēģinās savienoties ar nākamo serveri. Ja tas neizdosies, tad vēl ar nākamo "
-"utt. Jānorāda vismaz viens serveris. Spiediet uz servera, lai to izceltu."
+"Šis ir tīkla IRC serveru saraksts. Savienojoties ar tīklu, „Konversation“ "
+"vispirms mēģinās savienoties ar pirmo serveri sarakstā. Ja tas neizdosies, "
+"tā mēģinās savienoties ar otro serveri. Ja arī tas neizdosies, ar trešo utt. "
+"Jānorāda vismaz viens serveris. Spiediet uz servera, lai to izceltu."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_addServerButton)
 #: src/irc/servergroupdialogui.ui:151
 #, kde-format
 msgid "&Add..."
-msgstr "&Pievienot..."
+msgstr "&Pievienot…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_changeServerButton)
 #: src/irc/servergroupdialogui.ui:161
 #, kde-format
 msgid "E&dit..."
-msgstr "&Rediģēt..."
+msgstr "&Rediģēt…"
 
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_removeServerButton)
 #. i18n: ectx: property (toolTip), widget (QToolButton, m_removeChannelButton)
@@ -7456,13 +7447,13 @@ msgstr ""
 #: src/irc/servergroupdialogui.ui:239
 #, kde-format
 msgid "Add..."
-msgstr "Pievienot..."
+msgstr "Pievienot…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_changeChannelButton)
 #: src/irc/servergroupdialogui.ui:249
 #, kde-format
 msgid "Ed&it..."
-msgstr "&Rediģēt..."
+msgstr "&Rediģēt…"
 
 #: src/irc/serverlistdialog.cpp:52 src/quickconnectdialog.cpp:95
 #, kde-format
@@ -7541,13 +7532,13 @@ msgid ""
 "the Channels to automatically join once connected."
 msgstr ""
 "Spiediet te, lai definētu jaunu tīklu, ieskaitot serveri, ar kuru "
-"savienoties, un kanālus, pie kuriem pievienoties, pēc savienošanās."
+"savienoties, un kanālus, kuriem automātiski pievienoties pēc savienošanās."
 
 #. i18n: ectx: property (text), widget (QPushButton, m_addButton)
 #: src/irc/serverlistdialogui.ui:26
 #, kde-format
 msgid "&New..."
-msgstr "&Jauns..."
+msgstr "&Jauns…"
 
 #. i18n: ectx: property (text), widget (QPushButton, m_delButton)
 #: src/irc/serverlistdialogui.ui:48
@@ -7566,11 +7557,11 @@ msgid ""
 "Konversation is started for the first time, the Libera network and the "
 "<i>#kde</i> channel are already entered for you."
 msgstr ""
-"Te ir parādīts konfigurēto IRC tīklu saraksts. IRC tīkls ir vairāku kopā "
-"darbojošos serveru tīkls. Jums ir jāsavienojas ar vienu serveri tīklā, lai "
-"savienotos ar visu IRC tīklu. Pēc savienošanās „Konversation“ automātiski "
-"pievienosies parādītajiem kanāliem. Pirmo reizi ieslēdzot „Konversation“, "
-"jūsu ērtībai ir ievadīts „Libera“ tīkls un <i>#kde</i> kanāls."
+"Te ir parādīts konfigurēto IRC tīklu saraksts. IRC tīkls ir kopā strādājošu "
+"serveru kopums. Lai savienotos ar visu IRC tīklu, pietiek savienoties ar "
+"vienu tīkla serveri. Pēc savienošanās „Konversation“ automātiski "
+"pievienosies parādītajiem kanāliem. Pirmo reizi palaižot „Konversation“, "
+"jūsu ērtībai jau ir ievadīts „Libera“ tīkls un <i>#kde</i> kanāls."
 
 #. i18n: ectx: property (text), widget (ServerListView, m_serverList)
 #: src/irc/serverlistdialogui.ui:147
@@ -7582,7 +7573,7 @@ msgstr "Tīkls"
 #: src/irc/serverlistdialogui.ui:152
 #, kde-format
 msgid "Identity"
-msgstr "Identitātes"
+msgstr "Identitāte"
 
 #. i18n: ectx: property (text), widget (ServerListView, m_serverList)
 #: src/irc/serverlistdialogui.ui:157
@@ -7594,7 +7585,7 @@ msgstr "Kanāli"
 #: src/irc/serverlistdialogui.ui:165
 #, kde-format
 msgid "&Show at application startup"
-msgstr "&Rādīt, ieslēdzot programmu"
+msgstr "&Rādīt, ieslēdzot lietotni"
 
 #: src/irc/topichistorymodel.cpp:28
 #, kde-format
@@ -7653,7 +7644,7 @@ msgstr ""
 "„Konversation“ ir internetā retranslētas tērzēšanas (IRC) protokola "
 "klients.\n"
 "\n"
-"Sarunājaties ar draugiem internetā, iegūstiet jaunas paziņas un aizmirstiet "
+"Sarunājieties ar draugiem internetā, iegūstiet jaunas paziņas un aizmirstiet "
 "laiku sarunā par savām iemīļotākajām tēmām."
 
 #: src/main.cpp:36
@@ -7771,7 +7762,7 @@ msgstr "Christian Muehlhaeuser"
 #, kde-format
 msgid "Multiple modes extension, Close widget placement, OSD functionality"
 msgstr ""
-"Vairāku režīmu paplašinājums, aizvēršanas logdaļas novietojums, OSD "
+"Vairāku režīmu paplašinājums, aizvēršanas logrīka novietojums, OSD "
 "funkcionalitāte"
 
 #: src/main.cpp:48
@@ -7783,8 +7774,8 @@ msgstr "Gary Cramblitt"
 #, kde-format
 msgid "Documentation, Watched Nicks improvements, Custom web browser extension"
 msgstr ""
-"Dokumentācija, sekoto segvārdu uzlabojumi, pielāgotas pārlūkprogrammas "
-"pagarinājums"
+"Dokumentācija, sekoto segvārdu uzlabojumi, pielāgotas tīmekļa pārlūka "
+"paplašinājums"
 
 #: src/main.cpp:49
 #, kde-format
@@ -7794,7 +7785,7 @@ msgstr "Matthias Gierlings"
 #: src/main.cpp:49
 #, kde-format
 msgid "Color configurator, Highlight dialog"
-msgstr "Krāsu konfigurācija, izcēlumu lodziņš"
+msgstr "Krāsu konfigurācija, izcēlumu dialoglodziņš"
 
 #: src/main.cpp:50
 #, kde-format
@@ -7924,7 +7915,7 @@ msgstr "Steve Wollkind"
 #: src/main.cpp:62
 #, kde-format
 msgid "Close visible tab with shortcut patch"
-msgstr "Redzamās cilnes aizvēršana ar tastatūras saīsni labojums"
+msgstr "Redzamās cilnes aizvēršanas ar tastatūras saīsni labojums"
 
 #: src/main.cpp:63
 #, kde-format
@@ -7954,7 +7945,7 @@ msgstr "Ruud Nabben"
 #: src/main.cpp:65
 #, kde-format
 msgid "Option to enable IRC color filtering"
-msgstr "Opcijas ieslēgt IRC krāsu filtrēšanu"
+msgstr "Opcija IRC krāsu filtrēšanas ieslēgšanai"
 
 #: src/main.cpp:66
 #, kde-format
@@ -7994,7 +7985,7 @@ msgstr "Juan Carlos Torres"
 #: src/main.cpp:70
 #, kde-format
 msgid "Auto-join context menu"
-msgstr "Automātiski apvienota konteksta izvēlne"
+msgstr "Automātiskās pievienošanās konteksta izvēlne"
 
 #: src/main.cpp:71
 #, kde-format
@@ -8006,8 +7997,8 @@ msgstr "Travis McHenry"
 msgid ""
 "Various fixes, ported encryption to QCA2, added DH1080 key exchange support."
 msgstr ""
-"Dažādi labojumi, portēta šifrēšana uz QCA2, pievienota DH1080 atslēgu maiņas "
-"atbalsts."
+"Dažādi labojumi, šifrēšana portēta uz QCA2, pievienots DH1080 atslēgu "
+"apmaiņas atbalsts."
 
 #: src/main.cpp:72
 #, kde-format
@@ -8037,7 +8028,7 @@ msgstr "Martin Blumenstingl"
 #: src/main.cpp:74
 #, kde-format
 msgid "KStatusNotifierItem support, KIdleTime support, other enhancements"
-msgstr "„KStatusNotifierItem“ atbalsts, „KIdleTime“ atbalsts, citi labojumi"
+msgstr "„KStatusNotifierItem“ atbalsts, „KIdleTime“ atbalsts, citi uzlabojumi"
 
 #: src/main.cpp:84
 #, kde-format
@@ -8102,15 +8093,15 @@ msgstr "Savienojumam izmantot SSL"
 #: src/main.cpp:91
 #, kde-format
 msgid "Disable auto-connecting to any IRC networks"
-msgstr "Izslēgt automātisku savienošanos ar visiem IRC tīkliem"
+msgstr "Izslēgt automātisku savienošanos ar jebkuru IRC tīklu"
 
 #: src/main.cpp:92
 #, kde-format
 msgid ""
 "Delay D-Bus activity and UI creation by the specified amount of milliseconds"
 msgstr ""
-"Aizkavēt „D-Bus“ aktivitāti un grafiskās saskarnes veidošana uz noteiktu "
-"ilgumu milisekundēs"
+"Aizkavēt „D-Bus“ aktivitāti un grafiskās saskarnes veidošanu par norādīto "
+"milisekunžu skaitu"
 
 #: src/main.cpp:92
 #, kde-format
@@ -8140,12 +8131,12 @@ msgstr "Pārstartēt"
 #: src/mainwindow.cpp:136
 #, kde-format
 msgid "Quit and restart the application"
-msgstr "Iziet un pārstartē programmu"
+msgstr "Iziet un pārstartēt lietotni"
 
 #: src/mainwindow.cpp:141
 #, kde-format
 msgid "&Server List..."
-msgstr "&Serveru saraksts..."
+msgstr "&Serveru saraksts…"
 
 #: src/mainwindow.cpp:144
 #, kde-format
@@ -8155,7 +8146,7 @@ msgstr "Pārvaldīt tīklus un serverus"
 #: src/mainwindow.cpp:149
 #, kde-format
 msgid "Quick &Connect..."
-msgstr "Ātrā &savienošanās..."
+msgstr "Ātrā &savienošanās…"
 
 #: src/mainwindow.cpp:152
 #, kde-format
@@ -8170,7 +8161,7 @@ msgstr "At&kārtoti savienoties"
 #: src/mainwindow.cpp:160
 #, kde-format
 msgid "Reconnect to the current server."
-msgstr "Atkārtoti savienoties ar pašreizējo serveri"
+msgstr "Atkārtoti savienoties ar pašreizējo serveri."
 
 #: src/mainwindow.cpp:166
 #, kde-format
@@ -8185,7 +8176,7 @@ msgstr "Atvienoties no pašreizējā servera."
 #: src/mainwindow.cpp:174
 #, kde-format
 msgid "&Identities..."
-msgstr "&Identitātes..."
+msgstr "&Identitātes…"
 
 #: src/mainwindow.cpp:177
 #, kde-format
@@ -8216,7 +8207,7 @@ msgstr "Atvērt jaunā cilnē šī kanāla zināmo vēsturi"
 #: src/mainwindow.cpp:208 src/viewer/viewcontainer.cpp:936
 #, kde-format
 msgid "&Channel Settings..."
-msgstr "&Kanāla iestatījumi..."
+msgstr "&Kanāla iestatījumi…"
 
 #: src/mainwindow.cpp:211
 #, kde-format
@@ -8409,7 +8400,7 @@ msgstr "Globāla prombūtne"
 #: src/mainwindow.cpp:479 src/viewer/irccontextmenus.cpp:329
 #, kde-format
 msgid "&Join Channel..."
-msgstr "&Pievienoties kanālam..."
+msgstr "&Pievienoties kanālam…"
 
 #: src/mainwindow.cpp:483
 #, kde-format
@@ -8419,7 +8410,7 @@ msgstr "Pievienoties jaunam kanālam šajā serverī"
 #: src/mainwindow.cpp:495 src/mainwindow.cpp:856
 #, kde-format
 msgid "&IRC Color..."
-msgstr "&IRC krāsas..."
+msgstr "&IRC krāsas…"
 
 #: src/mainwindow.cpp:499
 #, kde-format
@@ -8439,7 +8430,7 @@ msgstr "Ievietot tikai jums redzamu horizontālu rindu pašreizējā cilnē"
 #: src/mainwindow.cpp:512 src/mainwindow.cpp:857
 #, kde-format
 msgid "Special &Character..."
-msgstr "Speciālā &rakstzīme..."
+msgstr "Speciālā &rakstzīme…"
 
 #: src/mainwindow.cpp:516
 #, kde-format
@@ -8454,7 +8445,7 @@ msgstr "Fokuss uz ievades lauku"
 #: src/mainwindow.cpp:534
 #, kde-format
 msgid "Close &All Open Queries"
-msgstr "Aizvērt &visas atvērās personīgās ziņas"
+msgstr "Aizvērt &visas atvērtās personīgās ziņas"
 
 #: src/mainwindow.cpp:543
 #, kde-format
@@ -8464,7 +8455,7 @@ msgstr "Rādīt segvārdu sarakstu"
 #: src/mainwindow.cpp:549
 #, kde-format
 msgid "Show/Hide Konversation"
-msgstr "Rādīt/slēgt „Konversation“"
+msgstr "Rādīt/slēpt „Konversation“"
 
 #: src/mainwindow.cpp:560
 #, kde-format
@@ -8502,9 +8493,9 @@ msgid ""
 "tray. Use <b>Quit</b> from the <b>Konversation</b> menu to quit the "
 "application.</p>"
 msgstr ""
-"<p>Pamatloga aizvēršana „Konversation“ paturēs ieslēgtu sistēmas ikonu "
-"joslā. Izmantojiet <b>Iziet</b> no <b>Konversation</b> izvēlnes, lai pilnībā "
-"izietu no programmas.</p>"
+"<p>Aizverot galveno logu, „Konversation“ turpinās darboties sistēmas ikonu "
+"joslā. Lai izietu no lietotnes, izmantojiet <b>Iziet</b> izvēlnē "
+"<b>Konversation</b>.</p>"
 
 #: src/mainwindow.cpp:661
 #, kde-format
@@ -8538,12 +8529,12 @@ msgstr "Pārslēgt globālo prombūtni"
 #: src/mainwindow.cpp:840
 #, kde-format
 msgid "Insert &IRC Color..."
-msgstr "Ievietot &IRC krāsu..."
+msgstr "Ievietot &IRC krāsu…"
 
 #: src/mainwindow.cpp:841
 #, kde-format
 msgid "Insert Special &Character..."
-msgstr "Ievietot speciālo &rakstzīmi..."
+msgstr "Ievietot speciālo &rakstzīmi…"
 
 #: src/mainwindow.cpp:842
 #, kde-format
@@ -8596,7 +8587,7 @@ msgstr "Jauna personīgā ziņa no %1"
 #: src/notificationhandler.cpp:164
 #, kde-format
 msgid "[Query] <%1>"
-msgstr "[Personīgā ziņā] <%1>"
+msgstr "[Personīgā ziņa] <%1>"
 
 #: src/notificationhandler.cpp:178
 #, kde-format
@@ -8637,7 +8628,7 @@ msgstr "DCC sūtījuma laikā notika kļūda: %1"
 #, kde-format
 msgctxt "%1 - filename"
 msgid "%1 File Transfer is complete"
-msgstr "%1 datņu sūtīšana ir pabeigta"
+msgstr "Datnes „%1“ pārsūtīšana ir pabeigta"
 
 #: src/notificationhandler.cpp:302
 #, kde-format
@@ -8695,7 +8686,7 @@ msgstr "Pievienojāties „%1“."
 #: src/queuetuner.cpp:224
 #, kde-format
 msgid "Reset..."
-msgstr "Atiestatīt..."
+msgstr "Atiestatīt…"
 
 #: src/queuetuner.cpp:229
 #, kde-format
@@ -8720,7 +8711,7 @@ msgstr "Aizvērt"
 #: src/queuetunerbase.ui:96
 #, kde-format
 msgid "Slow Queue"
-msgstr "Palēnināt rindu"
+msgstr "Lēnā rinda"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, m_slowType)
 #. i18n: ectx: property (text), item, widget (KComboBox, m_normalType)
@@ -8809,7 +8800,7 @@ msgstr "Baiti:"
 #: src/queuetunerbase.ui:267
 #, kde-format
 msgid "Normal Queue"
-msgstr "Normāla rinda"
+msgstr "Parastā rinda"
 
 #. i18n: ectx: property (title), widget (QGroupBox, m_fastBox)
 #: src/queuetunerbase.ui:438
@@ -8882,8 +8873,8 @@ msgid ""
 "If the IRC server requires a password, enter it here (most servers do not "
 "require a password.)"
 msgstr ""
-"IRC serveris pieprasa paroli. Ievadiet to te (parasti serveriem parole nav "
-"nepieciešama)."
+"Ja IRC serveris pieprasa paroli, ievadiet to te (lielākajai daļai serveru "
+"parole nav vajadzīga)."
 
 #: src/quickconnectdialog.cpp:79
 #, kde-format
@@ -8930,10 +8921,10 @@ msgid ""
 "The delay is the time it takes for messages from you to reach the server, "
 "and from the server back to you.</qt>"
 msgstr ""
-"<qt> Statusa josla parāda dažādus ziņojumus, tostarp jebkādas problēmas "
-"pievienotie serverim. Labajā pusē ir redzama servera pašreizējā aizture. "
-"Aizture ir laiks, kas paiet, lai ziņa sasniegtu serveri un lai atgrieztos "
-"atpakaļ.</qt>"
+"<qt>Statusa josla parāda dažādus ziņojumus, tostarp jebkādas problēmas, "
+"savienojoties ar serveri. Labajā malā ir redzama pašreizējā aizture līdz "
+"serverim. Aizture ir laiks, kas paiet, līdz jūsu ziņa sasniedz serveri un no "
+"servera atgriežas pie jums.</qt>"
 
 #: src/statusbar.cpp:147
 #, kde-format
@@ -9009,14 +9000,14 @@ msgid ""
 "custom web browser for web URLs.</p>"
 msgstr ""
 "<p>Atlasiet vienu vai vairākas <b>URL</b> adreses, pēc tam spiediet uz šīs "
-"pogas, lai palaistu programmu, kas ir sasaistīta ar URL MIME tipu.</p>–"
-"<p><b>Iestatījumu</b> <b>Uzvedības</b> sadaļas <b>Pamata</b> daļā varat "
-"norādīt pielāgotu pārlūkprogrammu tīmekļa vietņu adresēm.</p>"
+"pogas, lai palaistu lietotni, kas ir sasaistīta ar URL MIME tipu.</p>-"
+"<p><b>Iestatījumu</b> <b>Uzvedības</b> sadaļas <b>Vispārīgi</b> daļā varat "
+"norādīt pielāgotu tīmekļa pārlūku tīmekļa adresēm.</p>"
 
 #: src/urlcatcher.cpp:97
 #, kde-format
 msgid "&Save..."
-msgstr "&Saglabāt..."
+msgstr "&Saglabāt…"
 
 #: src/urlcatcher.cpp:100
 #, kde-format
@@ -9026,7 +9017,7 @@ msgstr "Atlasītās URL saglabāt diskā."
 #: src/urlcatcher.cpp:103
 #, kde-format
 msgid "Add Bookmark..."
-msgstr "Pievienot grāmatzīmi..."
+msgstr "Pievienot grāmatzīmi…"
 
 #: src/urlcatcher.cpp:111
 #, kde-format
@@ -9072,7 +9063,7 @@ msgstr "Dzēst atlasīto saiti."
 #, kde-format
 msgctxt "save url list"
 msgid "&Save List..."
-msgstr "&Saglabāt sarakstu..."
+msgstr "&Saglabāt sarakstu…"
 
 #: src/urlcatcher.cpp:130
 #, kde-format
@@ -9117,7 +9108,7 @@ msgstr "No"
 #: src/urlcatcher.cpp:172
 #, kde-format
 msgid "Date"
-msgstr "Date"
+msgstr "Datums"
 
 #: src/urlcatcher.cpp:230
 #, kde-format
@@ -9125,8 +9116,8 @@ msgid ""
 "You have selected more than one URL. Do you really want to open several URLs "
 "at once?"
 msgstr ""
-"Jūs atlasījāt vairāk par vienu URL adresi. Vai vēlaties vienlaicīgi atvērta "
-"vairākas URL adreses?"
+"Jūs atlasījāt vairāk par vienu URL adresi. Vai tiešām vēlaties vienlaicīgi "
+"atvērt vairākas URL adreses?"
 
 #: src/urlcatcher.cpp:231 src/urlcatcher.cpp:253
 #, kde-format
@@ -9139,9 +9130,9 @@ msgid ""
 "You have selected more than one URL. A file dialog to set the destination "
 "will open for each. Do you really want to save several URLs at once?"
 msgstr ""
-"Jūs atlasījāt vairāk par vienu URL adresi. Katrai atvērsies datnes lodziņš "
-"ar iespēju norādīt galamērķi. Vai tiešām vēlaties atvērt uzreiz vairākas URL "
-"adreses?"
+"Jūs atlasījāt vairāk par vienu URL adresi. Katrai atvērsies datnes "
+"dialoglodziņš ar iespēju norādīt galamērķi. Vai tiešām vēlaties uzreiz "
+"saglabāt vairākas URL adreses?"
 
 #: src/urlcatcher.cpp:266 src/viewer/irccontextmenus.cpp:761
 #, kde-format
@@ -9175,7 +9166,7 @@ msgstr "&Nav prom"
 #: src/viewer/awaylabel.cpp:22
 #, kde-format
 msgid "&Change away message..."
-msgstr "&Mainīt prombūtnes ziņu..."
+msgstr "&Mainīt prombūtnes ziņu…"
 
 #: src/viewer/awaylabel.cpp:33
 #, kde-format
@@ -9205,7 +9196,7 @@ msgstr "&Rādīt papildu režīmus >>"
 #: src/viewer/channeloptionsdialog.cpp:313
 #, kde-format
 msgid "Parameter"
-msgstr "Arguments"
+msgstr "Parametrs"
 
 #: src/viewer/channeloptionsdialog.cpp:320
 #, kde-format
@@ -9263,8 +9254,8 @@ msgid ""
 "p></qt>"
 msgstr ""
 "<qt><p>Šie kontrolē kanāla <em>režīmu</em>. Tos var mainīt tikai operators.</"
-"p><p><b>T</b>ikai uzaicinājumi nozīmē, ka kanālam var pievienoties tikai "
-"cilvēki, kuri ir saņēmuši uzaicinājumus. Lai kādu uzaicinājumu, kanāla "
+"p><p><b>T</b>ikai ar uzaicinājumu nozīmē, ka kanālam var pievienoties tikai "
+"cilvēki, kuri ir saņēmuši uzaicinājumu. Lai kādu uzaicinātu, kanāla "
 "operatoram kanālā ir jāieraksta komanda <em>/invite segvārds</em>.</p></qt>"
 
 #: src/viewer/channeloptionsdialog.cpp:617
@@ -9363,7 +9354,7 @@ msgstr "Tikai &uzaicināti lietotāji var pievienoties kanālam"
 #: src/viewer/channeloptionsui.ui:145
 #, kde-format
 msgid "&Moderated channel, only people with voice can write to the channel"
-msgstr "&Moderēts kanāls, tikai cilvēki ar balsi ar var rakstīt kanālā"
+msgstr "&Moderēts kanāls, tikai cilvēki ar balsi var rakstīt kanālā"
 
 #. i18n: ectx: property (text), widget (QCheckBox, userLimitChBox)
 #: src/viewer/channeloptionsui.ui:152
@@ -9405,7 +9396,7 @@ msgstr "Iestatīja"
 #: src/viewer/channeloptionsui.ui:298
 #, kde-format
 msgid "Time Set"
-msgstr "Laiks ir iestatīts"
+msgstr "Iestatīšanas laiks"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, updateBan)
 #: src/viewer/channeloptionsui.ui:321
@@ -9417,7 +9408,7 @@ msgstr "Atjaunināt aizliegumu"
 #: src/viewer/channeloptionsui.ui:340
 #, kde-format
 msgid "Add Ban"
-msgstr "Pievienots aizliegums"
+msgstr "Pievienot aizliegumu"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, removeBan)
 #: src/viewer/channeloptionsui.ui:359
@@ -9451,7 +9442,7 @@ msgstr "&Tīkla nosaukums:"
 #: src/viewer/editnotifydialog.cpp:48
 #, kde-format
 msgid "Pick the server network you will connect to here."
-msgstr "Atlasiet servera tīklu, ar kuru te savienosities."
+msgstr "Te atlasiet servera tīklu, ar kuru savienosieties."
 
 #: src/viewer/editnotifydialog.cpp:55
 #, kde-format
@@ -9553,7 +9544,7 @@ msgstr ""
 "<qt>Te varat atlasīt krāsu, kādā vēlaties nosūtīt tekstu. Ja izvēlēsieties "
 "krāsu un spiedīsiet „Labi“, atlasītā krāsa tiks pievienota ievades rindai. "
 "Jebkāds teksts pēc tās būs izvēlētajā krāsā līdz to atkal nomainīsiet.<br>\n"
-"<br>Piezīme: ne visi lietotāji ieslēdz opciju, lai to redzētu.</b></qt>"
+"<b>Piezīme: ne visi lietotāji ieslēdz opciju, lai to redzētu.</b></qt>"
 
 #. i18n: ectx: property (text), widget (QLabel, m_fgColorLbl)
 #: src/viewer/irccolorchooserui.ui:74
@@ -9585,13 +9576,13 @@ msgid ""
 "<b>Note:  Not all clients support this, and not all users turn on the option "
 "to see this.</b></qt>"
 msgstr ""
-"<qt>Te varat izvēlēties fona krāsu tekstam jūsu nosūtītajā ziņā.\n"
+"<qt>Te varat izvēlēties fona krāsu tekstam nākamajā ziņā, ko nosūtīsiet.\n"
 "Ja izvēlēsieties krāsu un nospiedīsiet „Labi“, izvēlētā krāsa tiks "
 "pievienota ievades rindai.\n"
-"jebkāds teksts, kas tiks rakstīts pēc tā, būs izvēlētajā krāsā līdz to atkal "
-"mainīsiet.<br>\n"
-"Izvēlieties noklusējuma „<i>Nekāda</i>“ nemainīs ziņas fona krāsu, tāpēc "
-"lasītāji redzēs ziņu ar normālu fona teksta krāsu.<br>\n"
+"Jebkāds teksts, kas tiks rakstīts pēc tās, būs ar izvēlēto krāsu, līdz to "
+"atkal mainīsiet.<br>\n"
+"Izvēloties noklusējuma vērtību „<i>Nav</i>“, ziņas fona krāsa netiks "
+"mainīta, tāpēc lasītāji redzēs ziņu ar savu parasto teksta fona krāsu.<br>\n"
 "<b>Piezīme: šo iespēju neatbalsta visi klienti un ne visi lietotāji ieslēdz "
 "opciju, lai to redzētu.</b></qt>"
 
@@ -9608,12 +9599,12 @@ msgstr "Pievienot grāmatzīmēm"
 #: src/viewer/irccontextmenus.cpp:141
 #, kde-format
 msgid "Open With..."
-msgstr "Atvērta ar..."
+msgstr "Atvērt ar…"
 
 #: src/viewer/irccontextmenus.cpp:142
 #, kde-format
 msgid "Save Link As..."
-msgstr "Saglabāt saiti kā..."
+msgstr "Saglabāt saiti kā…"
 
 #: src/viewer/irccontextmenus.cpp:282
 #, kde-format
@@ -9623,7 +9614,7 @@ msgstr "Meklēt „%1“ ar"
 #: src/viewer/irccontextmenus.cpp:296
 #, kde-format
 msgid "Configure Web Shortcuts..."
-msgstr "Konfigurēt tīmekļa saīsnes..."
+msgstr "Konfigurēt tīmekļa saīsnes…"
 
 #: src/viewer/irccontextmenus.cpp:332
 #, kde-format
@@ -9653,7 +9644,7 @@ msgstr "Sniegt operatora tiesības"
 #: src/viewer/irccontextmenus.cpp:392
 #, kde-format
 msgid "Take Op"
-msgstr "Pieņemt operatora tiesības"
+msgstr "Atņemt operatora tiesības"
 
 #: src/viewer/irccontextmenus.cpp:393
 #, kde-format
@@ -9663,7 +9654,7 @@ msgstr "Sniegt pusoperatora tiesības"
 #: src/viewer/irccontextmenus.cpp:394
 #, kde-format
 msgid "Take HalfOp"
-msgstr "Pieņemt pusoperatora tiesības"
+msgstr "Atņemt pusoperatora tiesības"
 
 #: src/viewer/irccontextmenus.cpp:395
 #, kde-format
@@ -9673,7 +9664,7 @@ msgstr "Sniegt balsi"
 #: src/viewer/irccontextmenus.cpp:396
 #, kde-format
 msgid "Take Voice"
-msgstr "Pieņemt balsi"
+msgstr "Atņemt balsi"
 
 #: src/viewer/irccontextmenus.cpp:400
 #, kde-format
@@ -9708,7 +9699,7 @@ msgstr "Aizliegt *!lietotājs@*.resursdators"
 #: src/viewer/irccontextmenus.cpp:408
 #, kde-format
 msgid "Ban *!user@domain"
-msgstr "Ban *!lietotājs@domēns"
+msgstr "Aizliegt *!lietotājs@domēns"
 
 #: src/viewer/irccontextmenus.cpp:410
 #, kde-format
@@ -9759,7 +9750,7 @@ msgstr "Noņemt no sekotajiem segvārdiem"
 #: src/viewer/irccontextmenus.cpp:451
 #, kde-format
 msgid "Send &File..."
-msgstr "Sūtīt &datni..."
+msgstr "Sūtīt &datni…"
 
 #: src/viewer/irccontextmenus.cpp:453
 #, kde-format
@@ -9795,7 +9786,7 @@ msgstr "Vai vēlaties beigt ignorēt atlasītos lietotājus?"
 #, kde-format
 msgctxt "Opens a query (private message) window with the author of the topic"
 msgid "Query author"
-msgstr "Personīgās ziņas autors"
+msgstr "Personīgā ziņa autoram"
 
 #: src/viewer/ircinput.cpp:53
 #, kde-format
@@ -9918,7 +9909,8 @@ msgid ""
 "The messages in the log file are displayed here. The oldest messages are at "
 "the top and the most recent are at the bottom."
 msgstr ""
-"Te parāda ziņas žurnāla datnē. Vecākās ziņas ir augšā, bet jaunākā apakšā."
+"Te parādītas žurnāla datnes ziņas. Vecākās ziņas ir augšā, bet jaunākās — "
+"apakšā."
 
 #: src/viewer/logfilereader.cpp:135
 #, kde-format
@@ -10059,7 +10051,7 @@ msgid ""
 "\n"
 "All associated tabs will be closed as well."
 msgstr ""
-"Vai tiešām vēlaties atvienoties no „%1“\n"
+"Vai tiešām vēlaties atvienoties no „%1“?\n"
 "\n"
 "Tiks aizvērtas arī visas saistītās cilnes."
 
@@ -10076,7 +10068,7 @@ msgstr "Atvienoties"
 #: src/viewer/topicedit.cpp:189
 #, kde-format
 msgid "Delete excess text"
-msgstr "Dzēš pārmērīgo tekstu"
+msgstr "Dzēst lieko tekstu"
 
 #: src/viewer/topicedit.cpp:203
 #, kde-format
@@ -10106,16 +10098,18 @@ msgid ""
 "a synchronized edit field, undo back to the original text or close and "
 "reopen the dialog."
 msgstr ""
-"Šis ir saraksts ar visām šī kanāla tēmām, kamēr cilne ir bijusi atvērta.\n"
+"Šis ir saraksts ar visām tēmām, kas šim kanālam ir iestatītas, kamēr tā "
+"cilne bija atvērta.\n"
 "\n"
-"Ja vienu un to pašu tēmu kāds ir uzlicis vairākas reizes, tad sarakstā būs "
-"redzama tikai pēdējā reize.\n"
+"Ja vienu un to pašu tēmu kāds iestata vairākas reizes pēc kārtas, tiek "
+"parādīta tikai pēdējā reize.\n"
 "\n"
-"Kad sarakstā atlasiet tēmu, tās tekstu iegūs rediģēšanas lauks zemāk. Kad "
-"sāksiet rediģēt lauka saturu saraksts ieslēgies parastā teksta atlases "
-"režīmā, lai kādu no šiem tekstiem varētu iekļaut savā jaunajā tēmā. Lai "
-"atgrieztos ievades atlases režīmā un sinhronizētā rediģēšanas laukā, "
-"atsauciet rīcību līdz sākotnējam tekstam vai no jauna atveriet šo logu."
+"Kad sarakstā atlasāt tēmu, tās teksts parādās rediģēšanas laukā zem "
+"saraksta. Tiklīdz sākat mainīt lauka saturu, saraksts pārslēdzas no parastā "
+"ierakstu atlases režīma uz teksta atlasi ierakstos, ja vēlaties kādu to daļu "
+"iekļaut jaunajā tēmā. Lai atgrieztos ierakstu atlases režīmā ar sinhronizētu "
+"rediģēšanas lauku, atsauciet izmaiņas līdz sākotnējam tekstam vai aizveriet "
+"un no jauna atveriet dialoglodziņu."
 
 #: src/viewer/trayicon.cpp:23
 #, kde-format
@@ -10125,7 +10119,7 @@ msgstr "IRC klients"
 #: src/viewer/viewcontainer.cpp:880
 #, kde-format
 msgid "Find Text..."
-msgstr "Meklēt tekstu..."
+msgstr "Meklēt tekstu…"
 
 #: src/viewer/viewcontainer.cpp:882
 #, kde-format
@@ -10145,7 +10139,7 @@ msgstr "&Atvērt „%1“ žurnāla datni"
 #: src/viewer/viewcontainer.cpp:931
 #, kde-format
 msgid "&Channel Settings for %1..."
-msgstr "„%1“ &kanāla iestatījumi..."
+msgstr "„%1“ &kanāla iestatījumi…"
 
 #: src/viewer/viewcontainer.cpp:2110
 #, kde-format
@@ -10166,7 +10160,7 @@ msgstr "Noklusējums ( %1 )"
 #: src/viewer/viewcontainer.cpp:2224
 #, kde-format
 msgid "&Rename Tab..."
-msgstr "&Pārdēvēt cilni..."
+msgstr "&Pārdēvēt cilni…"
 
 #: src/viewer/viewcontainer.cpp:2373
 #, kde-format
@@ -10176,7 +10170,7 @@ msgstr "Varat meklēt tikai teksta laukos."
 #: src/viewer/viewcontainer.cpp:2374
 #, kde-format
 msgid "Find Text Information"
-msgstr "Meklēt teksta informāciju"
+msgstr "Teksta meklēšanas informācija"
 
 #: src/viewer/viewcontainer.cpp:2974
 #, kde-format
