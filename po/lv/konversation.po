@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: konversation\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:57+0000\n"
-"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -2748,7 +2748,7 @@ msgstr "Neizdevās nosūtīt DCC %1 pieprasījumu partnerim caur IRC serveri."
 #: src/dcc/chat.cpp:118 src/dcc/transfersend.cpp:374
 #, kde-format
 msgid "Awaiting acceptance by remote user..."
-msgstr "Gaida attālinātā lietotāja piekrišanu…"
+msgstr "Gaida attālā lietotāja piekrišanu…"
 
 #: src/dcc/chat.cpp:147
 #, kde-format
@@ -2799,7 +2799,7 @@ msgstr ""
 msgid ""
 "Failed to forward port %1. Sending DCC request to remote user regardless."
 msgstr ""
-"Neizdevās pāradresēt portu %1. Sūta DCC pieprasījumu attālinātam lietotājam "
+"Neizdevās pāradresēt portu %1. Sūta DCC pieprasījumu attālam lietotājam "
 "tāpat."
 
 #: src/dcc/chat.cpp:316
@@ -3502,7 +3502,7 @@ msgstr "Gaida savienojumu"
 #: src/dcc/transferrecv.cpp:602
 #, kde-format
 msgid "Waiting for remote host's acceptance"
-msgstr "Gaida attālinātās ierīces piekrišanu"
+msgstr "Gaida attālās ierīces piekrišanu"
 
 #: src/dcc/transferrecv.cpp:612
 #, kde-format
